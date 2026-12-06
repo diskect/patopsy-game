@@ -120,3 +120,8 @@ button.clue{display:block;width:100%;text-align:left;border:2px solid transparen
 .slot .bd{font-size:14px}
 .slot .hd{font-size:14px}
 .pcard.debt::after{font-size:10px}
+
+.qt{margin:6px 0;padding:8px 10px;background:#1a2a48;border-radius:8px;color:#d6e0f5;font-size:14px;overflow-wrap:anywhere;hyphens:auto;-webkit-hyphens:auto}
+.qt .src{display:block;margin-top:4px}
+
+.err>.src{display:block;margin-bottom:2px}

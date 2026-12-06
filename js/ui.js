@@ -13,10 +13,11 @@ export function h(tag, attrs, ...kids) {
   return e;
 }
 
-export function mount(node) {
+export function mount(node, keepScroll = false) {
   const root = document.getElementById('app');
+  const top = root.scrollTop;
   root.replaceChildren(node);
-  root.scrollTop = 0;
+  root.scrollTop = keepScroll ? top : 0;
 }
 
 export const stars = (n) => '★'.repeat(n) + '☆'.repeat(3 - n);

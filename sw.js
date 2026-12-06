@@ -1,4 +1,4 @@
-const CACHE = 'patopsy-v5';
+const CACHE = 'patopsy-v6';
 const FILES = [
   './', 'index.html', 'manifest.webmanifest', 'css/app.css',
   'js/app.js', 'js/ui.js', 'js/date.js', 'js/storage.js', 'js/srs.js', 'js/content.js',
