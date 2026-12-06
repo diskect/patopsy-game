@@ -129,7 +129,7 @@ export function levelScreen(ctx, resume) {
         h('button', { class: 'deck grow' + (hintMove && hintMove.open ? ' hint' : ''), disabled: !open || revealed,
           onclick: () => { hintMove = null; S.open(L); persist(); render(); } },
           'Открыть категорию · ' + s.deck.length),
-        h('button', { class: 'btn small', disabled: revealed, onclick: () => { S.restart(L); sel = null; say('Уровень начат заново.'); persist(); render(); } }, 'Сбросить')),
+        h('button', { class: 'btn small', disabled: revealed, onclick: () => { if (!confirm('Сбросить уровень? Ошибки останутся в протоколе.')) return; S.restart(L); sel = null; say('Уровень начат заново.'); persist(); render(); } }, 'Сбросить')),
       h('div', { class: 'board' }, slots),
       h('div', { class: 'board' }, stacks),
       revealed ? revealPanel() : info,

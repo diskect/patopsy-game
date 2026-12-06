@@ -39,7 +39,7 @@ export function homeScreen(ctx) {
       stat(dueNow, 'долгов'),
       stat(p.streak.current, 'дней подряд')),
 
-    h('button', { class: 'tile rec', onclick: () => ctx.go.level(false) },
+    h('button', { class: 'tile rec', onclick: () => { if (!hasLevel || confirm('Начатый уровень пропадёт. Начать новый?')) ctx.go.level(false); } },
       h('b', {}, 'А. Пасьянс-классификация', h('span', { class: 'badge' }, 'рекомендуем')),
       h('span', {}, 'Разложи признаки по категориям: тап на карту, тап на категорию.')),
     hasLevel ? h('button', { class: 'btn block small', style: 'margin:-4px 0 10px', onclick: () => ctx.go.level(true) }, 'Продолжить начатый уровень') : null,
@@ -48,7 +48,7 @@ export function homeScreen(ctx) {
       h('span', {}, 'Вспомни ответ, проверь себя. Долги повторяются здесь же.')),
     h('button', { class: 'tile', onclick: () => ctx.go.cas() },
       h('b', {}, 'В. Клинический случай', (C.cases || []).length ? null : h('span', { class: 'badge' }, 'скоро')),
-      h('span', {}, 'Улики открываются по одной. Чем раньше назовёшь, тем больше звёзд.')),
+      h('span', {}, 'Улики по одной: синдром, вариант, обоснование, дифференциальный диагноз, протокол с цитатами.')),
 
     h('h2', {}, 'Главы'),
     h('div', { class: 'chips' },

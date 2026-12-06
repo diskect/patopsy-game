@@ -100,3 +100,23 @@ p{margin:6px 0}
 .kv{display:flex;justify-content:space-between;gap:8px;padding:6px 0;border-bottom:1px solid #35507f;font-size:15px}
 .note{background:#4a3a1a;border-radius:12px;padding:8px 12px;font-size:14px;margin:8px 0}
 .unv{color:#e0b060;font-size:12px}
+
+.quote{margin-top:6px;font-size:14px}
+.quote summary{min-height:44px;display:flex;align-items:center;color:var(--accent);font-weight:600;list-style:none}
+.quote summary::-webkit-details-marker{display:none}
+.quote summary::before{content:"▸";margin-right:6px}
+.quote[open] summary::before{content:"▾"}
+.quote p{margin:0 0 6px;padding:8px 10px;background:#1a2a48;border-radius:8px;color:#d6e0f5;overflow-wrap:anywhere;hyphens:auto;-webkit-hyphens:auto}
+.err.keyed{box-shadow:inset 3px 0 0 var(--accent)}
+.err .pv{margin:4px 0}
+.ministars{color:var(--accent);letter-spacing:2px}
+.clue{overflow-wrap:anywhere}
+button.clue{display:block;width:100%;text-align:left;border:2px solid transparent;color:#fff;font-family:-apple-system,system-ui,sans-serif;min-height:52px}
+.clue.pick.on{border-color:var(--accent)}
+.clue.key{border-color:var(--ok)}
+.clue.extra{border-color:var(--bad)}
+.err,.note,.info,.clue{overflow-wrap:anywhere}
+.pcard{font-size:15px;line-height:1.15;padding:4px 3px;min-height:96px}
+.slot .bd{font-size:14px}
+.slot .hd{font-size:14px}
+.pcard.debt::after{font-size:10px}
