@@ -43,9 +43,19 @@
       "title": "Патопсихологическое заключение"
     },
     {
+      "id": "s09",
+      "number": 9,
+      "title": "Сознание"
+    },
+    {
       "id": "s10",
       "number": 10,
       "title": "Восприятие"
+    },
+    {
+      "id": "s11",
+      "number": 11,
+      "title": "Эмоционально-личностная сфера и мотивация"
     }
   ],
   "categories": [
@@ -382,7 +392,7 @@
     {
       "id": "s03-distort",
       "sectionId": "s03",
-      "title": "Искажение психологом картины пациентом",
+      "title": "Искажение состояния и его проверка",
       "short": "Искажение картины",
       "kind": "classification",
       "source": {
@@ -509,7 +519,8 @@
       "confusableWith": [
         "pps-schizo",
         "pps-organic",
-        "pps-manic"
+        "pps-manic",
+        "pps-neurasthenic"
       ]
     },
     {
@@ -901,9 +912,7 @@
       "short": "Эпилепсия",
       "kind": "classification",
       "parentId": "att-diseases",
-      "confusableWith": [
-        "att-organic"
-      ],
+      "confusableWith": [],
       "source": {
         "file": "exam.md",
         "line": 491
@@ -918,8 +927,7 @@
       "kind": "classification",
       "parentId": "att-diseases",
       "confusableWith": [
-        "att-schizo",
-        "att-epilepsy"
+        "att-schizo"
       ],
       "source": {
         "file": "exam.md",
@@ -1034,9 +1042,7 @@
       "title": "Проявления снижения умственной работоспособности",
       "short": "Проявления снижения",
       "kind": "classification",
-      "confusableWith": [
-        "wd-vascular"
-      ],
+      "confusableWith": [],
       "source": {
         "file": "exam.md",
         "line": 495
@@ -1049,9 +1055,7 @@
       "title": "Работоспособность у сосудистых больных",
       "short": "Работоспособность, сосудистые",
       "kind": "classification",
-      "confusableWith": [
-        "wd-signs"
-      ],
+      "confusableWith": [],
       "source": {
         "file": "exam.md",
         "line": 503
@@ -1064,24 +1068,7 @@
       "title": "Пресыщение",
       "short": "Пресыщение",
       "kind": "classification",
-      "confusableWith": [
-        "att-fatigue"
-      ],
-      "source": {
-        "file": "exam.md",
-        "line": 511
-      },
-      "verified": false
-    },
-    {
-      "id": "att-fatigue",
-      "sectionId": "s05",
-      "title": "Утомление (в отличие от пресыщения)",
-      "short": "Утомление",
-      "kind": "classification",
-      "confusableWith": [
-        "att-satiation"
-      ],
+      "confusableWith": [],
       "source": {
         "file": "exam.md",
         "line": 511
@@ -1333,10 +1320,7 @@
       "short": "Бентон: органика",
       "kind": "classification",
       "parentId": "mem-benton",
-      "confusableWith": [
-        "ben-healthy",
-        "ben-gross"
-      ],
+      "confusableWith": [],
       "source": {
         "file": "exam.md",
         "line": 571
@@ -1350,9 +1334,7 @@
       "short": "Бентон: грубые",
       "kind": "classification",
       "parentId": "mem-benton",
-      "confusableWith": [
-        "ben-organic"
-      ],
+      "confusableWith": [],
       "source": {
         "file": "exam.md",
         "line": 573
@@ -1443,9 +1425,7 @@
       "short": "Пиктограммы: органика",
       "kind": "classification",
       "parentId": "picto-groups",
-      "confusableWith": [
-        "picto-intel"
-      ],
+      "confusableWith": [],
       "source": {
         "file": "exam.md",
         "line": 601
@@ -1475,9 +1455,7 @@
       "short": "Пиктограммы: снижение интеллекта",
       "kind": "classification",
       "parentId": "picto-groups",
-      "confusableWith": [
-        "picto-organic"
-      ],
+      "confusableWith": [],
       "source": {
         "file": "exam.md",
         "line": 605
@@ -1868,9 +1846,7 @@
       "title": "Нарушения динамики памяти",
       "short": "Динамика памяти",
       "kind": "classification",
-      "confusableWith": [
-        "ms-vascular"
-      ],
+      "confusableWith": [],
       "source": {
         "file": "exam.md",
         "line": 633
@@ -2892,7 +2868,7 @@
     {
       "id": "s08-concl-unint",
       "sectionId": "s08",
-      "title": "Если данные нельзя интерпретировать",
+      "title": "Заключение при остром психозе и неинтерпретируемых данных",
       "short": "Нет данных",
       "kind": "classification",
       "source": {
@@ -2902,15 +2878,223 @@
       "verified": false
     },
     {
+      "id": "cs-stupor",
+      "sectionId": "s09",
+      "title": "Оглушение",
+      "short": "Оглушение",
+      "kind": "classification",
+      "parentId": "cs-syndromes",
+      "confusableWith": [
+        "cs-amentia"
+      ],
+      "source": {
+        "file": "exam.md",
+        "line": 847
+      },
+      "verified": false
+    },
+    {
+      "id": "cs-delirium",
+      "sectionId": "s09",
+      "title": "Делирий",
+      "short": "Делирий",
+      "kind": "classification",
+      "parentId": "cs-syndromes",
+      "confusableWith": [
+        "cs-oneiroid"
+      ],
+      "source": {
+        "file": "exam.md",
+        "line": 849
+      },
+      "verified": false
+    },
+    {
+      "id": "cs-amentia",
+      "sectionId": "s09",
+      "title": "Аменция",
+      "short": "Аменция",
+      "kind": "classification",
+      "parentId": "cs-syndromes",
+      "confusableWith": [
+        "cs-stupor"
+      ],
+      "source": {
+        "file": "exam.md",
+        "line": 851
+      },
+      "verified": false
+    },
+    {
+      "id": "cs-oneiroid",
+      "sectionId": "s09",
+      "title": "Онейроидное помрачение",
+      "short": "Онейроид",
+      "kind": "classification",
+      "parentId": "cs-syndromes",
+      "confusableWith": [
+        "cs-delirium"
+      ],
+      "source": {
+        "file": "exam.md",
+        "line": 853
+      },
+      "verified": false
+    },
+    {
+      "id": "cs-twilight",
+      "sectionId": "s09",
+      "title": "Сумеречное состояние сознания",
+      "short": "Сумеречное",
+      "kind": "classification",
+      "parentId": "cs-syndromes",
+      "confusableWith": [
+        "cs-oneiroid"
+      ],
+      "source": {
+        "file": "exam.md",
+        "line": 855
+      },
+      "verified": false
+    },
+    {
+      "id": "cs-pseudodem",
+      "sectionId": "s09",
+      "title": "Псевдодеменция",
+      "short": "Псевдодеменция",
+      "kind": "classification",
+      "parentId": "cs-syndromes",
+      "confusableWith": [
+        "cs-twilight"
+      ],
+      "source": {
+        "file": "exam.md",
+        "line": 857
+      },
+      "verified": false
+    },
+    {
+      "id": "cs-depers",
+      "sectionId": "s09",
+      "title": "Деперсонализация",
+      "short": "Деперсонализация",
+      "kind": "classification",
+      "parentId": "cs-syndromes",
+      "confusableWith": [
+        "cs-pseudodem"
+      ],
+      "source": {
+        "file": "exam.md",
+        "line": 859
+      },
+      "verified": false
+    },
+    {
+      "id": "jaspers",
+      "sectionId": "s09",
+      "title": "Критерии помрачения сознания по Ясперсу",
+      "short": "Критерии Ясперса",
+      "kind": "classification",
+      "source": {
+        "file": "exam.md",
+        "line": 861
+      },
+      "verified": false,
+      "confusableWith": []
+    },
+    {
+      "id": "phil-conscious",
+      "sectionId": "s09",
+      "title": "Три значения «сознания» в философии",
+      "short": "Сознание в философии",
+      "kind": "classification",
+      "source": {
+        "file": "exam.md",
+        "line": 841
+      },
+      "verified": false
+    },
+    {
+      "id": "depers-gnostic",
+      "sectionId": "s09",
+      "title": "Деперсонализация: нарушения гностических функций",
+      "short": "Гностические нарушения",
+      "kind": "classification",
+      "parentId": "cs-depers-g",
+      "source": {
+        "file": "exam.md",
+        "line": 871
+      },
+      "verified": false,
+      "confusableWith": []
+    },
+    {
+      "id": "dysmorphophobia",
+      "sectionId": "s09",
+      "title": "Дисморфофобия",
+      "short": "Дисморфофобия",
+      "kind": "classification",
+      "parentId": "cs-dysmorph",
+      "confusableWith": [
+        "dysmorphomania"
+      ],
+      "source": {
+        "file": "exam.md",
+        "line": 871
+      },
+      "verified": false
+    },
+    {
+      "id": "dysmorphomania",
+      "sectionId": "s09",
+      "title": "Дисморфомания",
+      "short": "Дисморфомания",
+      "kind": "classification",
+      "parentId": "cs-dysmorph",
+      "confusableWith": [
+        "dysmorphophobia"
+      ],
+      "source": {
+        "file": "exam.md",
+        "line": 871
+      },
+      "verified": false
+    },
+    {
+      "id": "cs-syndromes",
+      "sectionId": "s09",
+      "title": "Синдромы помрачения сознания",
+      "short": "Синдромы сознания",
+      "kind": "classification",
+      "isGroup": true,
+      "verified": false
+    },
+    {
+      "id": "cs-depers-g",
+      "sectionId": "s09",
+      "title": "Деперсонализация",
+      "short": "Деперсонализация (группа)",
+      "kind": "classification",
+      "isGroup": true,
+      "verified": false
+    },
+    {
+      "id": "cs-dysmorph",
+      "sectionId": "s09",
+      "title": "Нарушения схемы тела",
+      "short": "Схема тела",
+      "kind": "classification",
+      "isGroup": true,
+      "verified": false
+    },
+    {
       "id": "ill-affective",
       "sectionId": "s10",
       "title": "Аффективные иллюзии",
       "short": "Аффективные",
       "kind": "classification",
       "parentId": "perc-illusions",
-      "confusableWith": [
-        "ill-psychological"
-      ],
+      "confusableWith": [],
       "source": {
         "file": "exam.md",
         "line": 883
@@ -2956,9 +3140,7 @@
       "short": "Психологические",
       "kind": "classification",
       "parentId": "perc-illusions",
-      "confusableWith": [
-        "ill-affective"
-      ],
+      "confusableWith": [],
       "source": {
         "file": "exam.md",
         "line": 889
@@ -2974,7 +3156,6 @@
       "parentId": "perc-phenomena",
       "definition": "Искажение восприятия реально существующего объекта.",
       "confusableWith": [
-        "pe-hall",
         "pe-pseudo"
       ],
       "source": {
@@ -2992,7 +3173,6 @@
       "parentId": "perc-phenomena",
       "definition": "Восприятия без объекта, достигшие яркости и чувственной силы восприятия.",
       "confusableWith": [
-        "pe-illusion",
         "pe-pseudo"
       ],
       "source": {
@@ -3209,6 +3389,480 @@
       "kind": "classification",
       "isGroup": true,
       "verified": false
+    },
+    {
+      "id": "em-obtuse",
+      "sectionId": "s11",
+      "title": "Эмоциональная тупость",
+      "short": "Эмоциональная тупость",
+      "kind": "classification",
+      "parentId": "em-adequacy",
+      "confusableWith": [
+        "em-parathymia"
+      ],
+      "source": {
+        "file": "exam.md",
+        "line": 931
+      },
+      "verified": false
+    },
+    {
+      "id": "em-parathymia",
+      "sectionId": "s11",
+      "title": "Паратимия",
+      "short": "Паратимия",
+      "kind": "classification",
+      "parentId": "em-adequacy",
+      "confusableWith": [
+        "em-obtuse",
+        "em-inadequate"
+      ],
+      "source": {
+        "file": "exam.md",
+        "line": 931
+      },
+      "verified": false
+    },
+    {
+      "id": "em-inadequate",
+      "sectionId": "s11",
+      "title": "Неадекватность по силе или знаку",
+      "short": "Неадекватность",
+      "kind": "classification",
+      "parentId": "em-adequacy",
+      "confusableWith": [
+        "em-parathymia"
+      ],
+      "source": {
+        "file": "exam.md",
+        "line": 931
+      },
+      "verified": false
+    },
+    {
+      "id": "er-excit",
+      "sectionId": "s11",
+      "title": "Повышенная эмоциональная возбудимость",
+      "short": "Возбудимость",
+      "kind": "classification",
+      "parentId": "em-reaction",
+      "confusableWith": [
+        "er-dysphoric"
+      ],
+      "source": {
+        "file": "exam.md",
+        "line": 937
+      },
+      "verified": false
+    },
+    {
+      "id": "er-stagnation",
+      "sectionId": "s11",
+      "title": "Эмоциональный застой",
+      "short": "Застой",
+      "kind": "classification",
+      "parentId": "em-reaction",
+      "confusableWith": [
+        "er-labile"
+      ],
+      "source": {
+        "file": "exam.md",
+        "line": 937
+      },
+      "verified": false
+    },
+    {
+      "id": "er-labile",
+      "sectionId": "s11",
+      "title": "Лабильность аффекта",
+      "short": "Лабильность",
+      "kind": "classification",
+      "parentId": "em-reaction",
+      "confusableWith": [
+        "er-stagnation"
+      ],
+      "source": {
+        "file": "exam.md",
+        "line": 937
+      },
+      "verified": false
+    },
+    {
+      "id": "er-hypothymia",
+      "sectionId": "s11",
+      "title": "Гипотимия",
+      "short": "Гипотимия",
+      "kind": "classification",
+      "parentId": "em-reaction",
+      "confusableWith": [
+        "er-hyperthymia"
+      ],
+      "source": {
+        "file": "exam.md",
+        "line": 937
+      },
+      "verified": false
+    },
+    {
+      "id": "er-hyperthymia",
+      "sectionId": "s11",
+      "title": "Гипертимия",
+      "short": "Гипертимия",
+      "kind": "classification",
+      "parentId": "em-reaction",
+      "confusableWith": [
+        "er-hypothymia"
+      ],
+      "source": {
+        "file": "exam.md",
+        "line": 937
+      },
+      "verified": false
+    },
+    {
+      "id": "er-dysphoric",
+      "sectionId": "s11",
+      "title": "Дисфорическое реагирование",
+      "short": "Дисфория",
+      "kind": "classification",
+      "parentId": "em-reaction",
+      "confusableWith": [
+        "er-excit"
+      ],
+      "source": {
+        "file": "exam.md",
+        "line": 937
+      },
+      "verified": false
+    },
+    {
+      "id": "er-ambivalence",
+      "sectionId": "s11",
+      "title": "Амбивалентность",
+      "short": "Амбивалентность",
+      "kind": "classification",
+      "parentId": "em-reaction",
+      "confusableWith": [
+        "er-labile"
+      ],
+      "source": {
+        "file": "exam.md",
+        "line": 937
+      },
+      "verified": false
+    },
+    {
+      "id": "strength-all",
+      "sectionId": "s11",
+      "title": "Эмоции по силе и длительности",
+      "short": "Сила и длительность",
+      "kind": "classification",
+      "parentId": "em-strength",
+      "source": {
+        "file": "exam.md",
+        "line": 933
+      },
+      "verified": false
+    },
+    {
+      "id": "syn-depr",
+      "sectionId": "s11",
+      "title": "Депрессивный синдром: эмоции",
+      "short": "Депрессия",
+      "kind": "classification",
+      "parentId": "em-syndromes",
+      "confusableWith": [
+        "syn-mania",
+        "syn-fade"
+      ],
+      "source": {
+        "file": "exam.md",
+        "line": 939
+      },
+      "verified": false
+    },
+    {
+      "id": "syn-mania",
+      "sectionId": "s11",
+      "title": "Маниакальный синдром: эмоции",
+      "short": "Мания",
+      "kind": "classification",
+      "parentId": "em-syndromes",
+      "confusableWith": [
+        "syn-depr"
+      ],
+      "source": {
+        "file": "exam.md",
+        "line": 941
+      },
+      "verified": false
+    },
+    {
+      "id": "syn-fade",
+      "sectionId": "s11",
+      "title": "Эмоциональное угасание",
+      "short": "Угасание",
+      "kind": "classification",
+      "parentId": "em-syndromes",
+      "confusableWith": [
+        "syn-depr"
+      ],
+      "source": {
+        "file": "exam.md",
+        "line": 943
+      },
+      "verified": false
+    },
+    {
+      "id": "ed-schizo",
+      "sectionId": "s11",
+      "title": "Эмоции при шизофрении",
+      "short": "Шизофрения",
+      "kind": "classification",
+      "parentId": "em-diseases",
+      "confusableWith": [
+        "ed-organic"
+      ],
+      "source": {
+        "file": "exam.md",
+        "line": 945
+      },
+      "verified": false
+    },
+    {
+      "id": "ed-affective",
+      "sectionId": "s11",
+      "title": "Эмоции при аффективных психозах",
+      "short": "Аффективные психозы",
+      "kind": "classification",
+      "parentId": "em-diseases",
+      "confusableWith": [
+        "ed-schizo"
+      ],
+      "source": {
+        "file": "exam.md",
+        "line": 947
+      },
+      "verified": false
+    },
+    {
+      "id": "ed-organic",
+      "sectionId": "s11",
+      "title": "Эмоции при органических заболеваниях мозга",
+      "short": "Органика",
+      "kind": "classification",
+      "parentId": "em-diseases",
+      "confusableWith": [
+        "ed-schizo"
+      ],
+      "source": {
+        "file": "exam.md",
+        "line": 949
+      },
+      "verified": false
+    },
+    {
+      "id": "mot-def",
+      "sectionId": "s11",
+      "title": "Определения: мотивация, потребность, мотив, воля",
+      "short": "Определения",
+      "kind": "classification",
+      "source": {
+        "file": "exam.md",
+        "line": 961
+      },
+      "verified": false
+    },
+    {
+      "id": "mot-pheno",
+      "sectionId": "s11",
+      "title": "Феномены мотивационной и волевой активности",
+      "short": "Феномены мотивации",
+      "kind": "classification",
+      "source": {
+        "file": "exam.md",
+        "line": 963
+      },
+      "verified": false
+    },
+    {
+      "id": "needs-types",
+      "sectionId": "s11",
+      "title": "Потребности в иерархии",
+      "short": "Типы потребностей",
+      "kind": "classification",
+      "parentId": "mot-pheno-g",
+      "source": {
+        "file": "exam.md",
+        "line": 963
+      },
+      "verified": false
+    },
+    {
+      "id": "md-schizo",
+      "sectionId": "s11",
+      "title": "Мотивация при шизофрении",
+      "short": "Шизофрения",
+      "kind": "classification",
+      "parentId": "mot-diseases",
+      "confusableWith": [
+        "md-organic"
+      ],
+      "source": {
+        "file": "exam.md",
+        "line": 965
+      },
+      "verified": false
+    },
+    {
+      "id": "md-affective",
+      "sectionId": "s11",
+      "title": "Мотивация при аффективных психозах",
+      "short": "Аффективные психозы",
+      "kind": "classification",
+      "parentId": "mot-diseases",
+      "confusableWith": [
+        "md-schizo"
+      ],
+      "source": {
+        "file": "exam.md",
+        "line": 965
+      },
+      "verified": false
+    },
+    {
+      "id": "md-organic",
+      "sectionId": "s11",
+      "title": "Мотивация при органических поражениях мозга",
+      "short": "Органика",
+      "kind": "classification",
+      "parentId": "mot-diseases",
+      "confusableWith": [
+        "md-schizo",
+        "md-epilepsy"
+      ],
+      "source": {
+        "file": "exam.md",
+        "line": 965
+      },
+      "verified": false
+    },
+    {
+      "id": "md-epilepsy",
+      "sectionId": "s11",
+      "title": "Мотивация при эпилепсии",
+      "short": "Эпилепсия",
+      "kind": "classification",
+      "parentId": "mot-diseases",
+      "confusableWith": [
+        "md-organic"
+      ],
+      "source": {
+        "file": "exam.md",
+        "line": 965
+      },
+      "verified": false
+    },
+    {
+      "id": "md-neurosis",
+      "sectionId": "s11",
+      "title": "Мотивация при неврозах",
+      "short": "Неврозы",
+      "kind": "classification",
+      "parentId": "mot-diseases",
+      "source": {
+        "file": "exam.md",
+        "line": 965
+      },
+      "verified": false
+    },
+    {
+      "id": "pe-triad",
+      "sectionId": "s11",
+      "title": "Триада Ганнушкина (психопатии)",
+      "short": "Триада Ганнушкина",
+      "kind": "classification",
+      "definition": "Тотальность, стабильность, социальная дезадаптация.",
+      "source": {
+        "file": "exam.md",
+        "line": 957
+      },
+      "verified": false
+    },
+    {
+      "id": "pers-chg",
+      "sectionId": "s11",
+      "title": "Нарушения личности",
+      "short": "Нарушения личности",
+      "kind": "classification",
+      "source": {
+        "file": "exam.md",
+        "line": 955
+      },
+      "verified": false
+    },
+    {
+      "id": "em-adequacy",
+      "sectionId": "s11",
+      "title": "Нарушения адекватности эмоций",
+      "short": "Адекватность эмоций",
+      "kind": "classification",
+      "isGroup": true,
+      "verified": false
+    },
+    {
+      "id": "em-reaction",
+      "sectionId": "s11",
+      "title": "Нарушения эмоционального реагирования",
+      "short": "Эмоциональное реагирование",
+      "kind": "classification",
+      "isGroup": true,
+      "verified": false
+    },
+    {
+      "id": "em-strength",
+      "sectionId": "s11",
+      "title": "Эмоции по силе и длительности",
+      "short": "Сила и длительность",
+      "kind": "classification",
+      "isGroup": true,
+      "verified": false
+    },
+    {
+      "id": "em-syndromes",
+      "sectionId": "s11",
+      "title": "Эмоции при синдромах",
+      "short": "Эмоции при синдромах",
+      "kind": "classification",
+      "isGroup": true,
+      "verified": false
+    },
+    {
+      "id": "em-diseases",
+      "sectionId": "s11",
+      "title": "Эмоции при заболеваниях",
+      "short": "Эмоции при болезнях",
+      "kind": "classification",
+      "isGroup": true,
+      "verified": false
+    },
+    {
+      "id": "mot-diseases",
+      "sectionId": "s11",
+      "title": "Мотивация при заболеваниях",
+      "short": "Мотивация при болезнях",
+      "kind": "classification",
+      "isGroup": true,
+      "verified": false
+    },
+    {
+      "id": "mot-pheno-g",
+      "sectionId": "s11",
+      "title": "Иерархия потребностей",
+      "short": "Иерархия потребностей",
+      "kind": "classification",
+      "isGroup": true,
+      "verified": false
     }
   ],
   "cards": [
@@ -3219,7 +3873,7 @@
         "s01-tasks-pp"
       ],
       "kind": "feature",
-      "why": "Первая задача ПИ: вспомогательные данные для диагностики.",
+      "why": "Задача ПИ: диагностика носит вспомогательный характер. Не путать с клинико-психологической диагностикой (диагноз и прогноз) из практических задач КП.",
       "verified": false,
       "full": "Получение данных для диагностики (вспомогательный характер): раннее выявление симптомов, отграничение заболевания."
     },
@@ -3236,12 +3890,12 @@
     },
     {
       "id": "c-01003",
-      "text": "Участие в экспертной работе",
+      "text": "ПИ: врачебно-трудовая, военная, судебная",
       "categoryIds": [
         "s01-tasks-pp"
       ],
       "kind": "feature",
-      "why": "Экспертная работа входит в задачи ПИ.",
+      "why": "Задача ПИ: участие в экспертизе трёх видов. У КП экспертиза включает ещё психолого-педагогическую.",
       "verified": false,
       "full": "Врачебно-трудовая, военно-врачебная, судебная экспертиза."
     },
@@ -3252,7 +3906,7 @@
         "s01-tasks-pp"
       ],
       "kind": "feature",
-      "why": "Реабилитация входит в задачи ПИ.",
+      "why": "Задача ПИ: участие в реабилитации. Практическая задача КП шире: социально-трудовая реабилитация и восстановление ВПФ.",
       "verified": false
     },
     {
@@ -3358,18 +4012,18 @@
         "s01-practical-cp"
       ],
       "kind": "feature",
-      "why": "Практическая задача: диагноз и прогноз.",
+      "why": "Практическая задача КП: психологический диагноз и прогноз. У ПИ диагностика лишь вспомогательная.",
       "verified": false,
       "full": "Психологический диагноз и прогноз."
     },
     {
       "id": "c-01015",
-      "text": "Клинико-психологическая экспертиза",
+      "text": "КП: экспертиза, в т.ч. педагогическая",
       "categoryIds": [
         "s01-practical-cp"
       ],
       "kind": "feature",
-      "why": "Практическая задача: экспертиза разных видов.",
+      "why": "Практическая задача КП: экспертиза, включающая психолого-педагогическую. У ПИ три вида: врачебно-трудовая, военная, судебная.",
       "verified": false,
       "full": "Медико-социальная, судебно-психиатрическая, военно-медицинская, психолого-педагогическая."
     },
@@ -3386,12 +4040,12 @@
     },
     {
       "id": "c-01017",
-      "text": "Реабилитация и восстановление ВПФ",
+      "text": "КП: социально-трудовая реабилитация, ВПФ",
       "categoryIds": [
         "s01-practical-cp"
       ],
       "kind": "feature",
-      "why": "Практическая задача: реабилитация.",
+      "why": "Практическая задача КП: социально-трудовая реабилитация и восстановление ВПФ. У ПИ — просто участие в реабилитации.",
       "verified": false,
       "full": "Социально-трудовая реабилитация больных и восстановление высших психических функций."
     },
@@ -3417,13 +4071,14 @@
     },
     {
       "id": "c-01020",
-      "text": "Патопсихология",
+      "text": "Патопсихология как раздел КП",
       "categoryIds": [
         "s01-structure-cp"
       ],
       "kind": "feature",
       "why": "Часть структуры клинической психологии.",
-      "verified": false
+      "verified": false,
+      "full": "Патопсихология"
     },
     {
       "id": "c-01021",
@@ -3480,7 +4135,7 @@
     },
     {
       "id": "c-01026",
-      "text": "Исходит из норма-закономерностей психики",
+      "text": "Исходит из закономерностей нормы",
       "categoryIds": [
         "s01-pp-def"
       ],
@@ -3565,13 +4220,14 @@
     },
     {
       "id": "c-01034",
-      "text": "Объект: психика больного человека",
+      "text": "Объект ПИ: психика больного человека",
       "categoryIds": [
         "s01-pp-vs-other"
       ],
       "kind": "feature",
       "why": "Объект исследования.",
-      "verified": false
+      "verified": false,
+      "full": "Объект: психика больного человека"
     },
     {
       "id": "c-01035",
@@ -3925,17 +4581,6 @@
       "full": "Эксперимент подстраивается под испытуемого"
     },
     {
-      "id": "c-02022",
-      "text": "Важен способ, не результат",
-      "categoryIds": [
-        "s02-pe-features"
-      ],
-      "kind": "feature",
-      "why": "Качественный анализ.",
-      "verified": false,
-      "full": "В патопсихологии не так важен результат, как способ, которым он достигнут."
-    },
-    {
       "id": "c-02023",
       "text": "Объясняет причину: «почему так?»",
       "categoryIds": [
@@ -3979,23 +4624,25 @@
     },
     {
       "id": "c-02027",
-      "text": "Наблюдение",
+      "text": "Психопатология: наблюдение",
       "categoryIds": [
         "s02-pn-method"
       ],
       "kind": "feature",
-      "why": "Метод психопатологии: клинический.",
-      "verified": false
+      "why": "Клинический метод психопатологии. В патопсихологии наблюдение входит в клинико-психологические методы.",
+      "verified": false,
+      "full": "Наблюдение"
     },
     {
       "id": "c-02028",
-      "text": "Беседа",
+      "text": "Психопатология: беседа",
       "categoryIds": [
         "s02-pn-method"
       ],
       "kind": "feature",
-      "why": "Метод психопатологии: клинический.",
-      "verified": false
+      "why": "Клинический метод психопатологии. В патопсихологии беседа входит в клинико-психологические методы.",
+      "verified": false,
+      "full": "Беседа"
     },
     {
       "id": "c-02029",
@@ -4031,7 +4678,7 @@
     },
     {
       "id": "c-02032",
-      "text": "Сохранные функции",
+      "text": "Сохранные функции → план восстановления",
       "categoryIds": [
         "s02-pe-analyzes"
       ],
@@ -4064,18 +4711,18 @@
     },
     {
       "id": "c-02035",
-      "text": "Важны и сохранные стороны психики",
+      "text": "В выводах отражать и сохранное",
       "categoryIds": [
         "s02-pi-feat"
       ],
       "kind": "feature",
-      "why": "Особенность ПИ.",
+      "why": "Особенность ПИ: в выводах нужны не только нарушенные, но и сохранные стороны.",
       "verified": false,
       "full": "Нужно отражать не только нарушенные, но и сохранные стороны."
     },
     {
       "id": "c-02036",
-      "text": "Цель исследования",
+      "text": "Цель: дифдиагностика, глубина, терапия",
       "categoryIds": [
         "s02-method-rules"
       ],
@@ -4185,7 +4832,7 @@
         "s03-hard-patients"
       ],
       "kind": "feature",
-      "why": "Трудный пациент.",
+      "why": "Тип пациента, с которым трудно работать. Агрессия как проявление в беседе — другая категория.",
       "verified": false,
       "full": "Гетеро- и аутоагрессия."
     },
@@ -4246,7 +4893,7 @@
         "s03-hard-comm"
       ],
       "kind": "feature",
-      "why": "Сложность общения.",
+      "why": "Проявление в общении (сложность беседы), а не тип пациента.",
       "verified": false
     },
     {
@@ -4425,7 +5072,7 @@
         "s03-distort"
       ],
       "kind": "feature",
-      "why": "Способ проверить жалобы.",
+      "why": "Способ проверки жалоб, а не вид искажения: психолог намеренно ошибается.",
       "verified": false,
       "full": "Психолог намеренно ошибается и смотрит, заметит ли пациент (хорошо при жалобах на невнимательность)."
     },
@@ -4662,7 +5309,7 @@
       "categoryIds": [
         "pps-schizo"
       ],
-      "kind": "core",
+      "kind": "feature",
       "sphere": "thinking",
       "distinctive": true,
       "why": "Ядро шизофренического ППС: нарушена избирательность восприятия, памяти и мышления.",
@@ -4734,15 +5381,16 @@
     },
     {
       "id": "c-04007",
-      "text": "Резонерство, разноплановость",
+      "text": "Эмоционально-выхолощенное резонёрство",
       "categoryIds": [
         "pps-schizo"
       ],
       "kind": "feature",
       "sphere": "thinking",
       "distinctive": true,
-      "why": "Нарушена целенаправленность: эмоционально-выхолощенное резонёрство, разноплановость.",
-      "verified": false
+      "why": "Эмоционально выхолощенное резонёрство типично для шизофрении. При личностно-аномальном ППС резонёрство эмоционально насыщено.",
+      "verified": false,
+      "full": "Резонерство (эмоционально выхолощенное), разноплановость."
     },
     {
       "id": "c-04008",
@@ -4838,7 +5486,7 @@
       ],
       "kind": "feature",
       "sphere": "motivation",
-      "distinctive": true,
+      "distinctive": false,
       "why": "Личностно-мотивационное расстройство: изменение структуры иерархии мотивов.",
       "verified": false
     },
@@ -4880,7 +5528,7 @@
     },
     {
       "id": "c-04019",
-      "text": "Вычурные фразы, «свои» слова",
+      "text": "Вычурные фразы, странное построение",
       "categoryIds": [
         "pps-schizo"
       ],
@@ -4888,7 +5536,8 @@
       "sphere": "speech",
       "distinctive": true,
       "why": "Вычурные формулировки, странное построение фраз, монолог.",
-      "verified": false
+      "verified": false,
+      "full": "Витиеватые фразы, вычурные формулировки, обилие оценочных суждений."
     },
     {
       "id": "c-04020",
@@ -4964,18 +5613,6 @@
       "sphere": "thinking",
       "distinctive": true,
       "why": "Главным образом динамические нарушения: падают скорость и интенсивность.",
-      "verified": false
-    },
-    {
-      "id": "c-04026",
-      "text": "Гиперкритичная оценка своих результатов",
-      "categoryIds": [
-        "pps-depressive"
-      ],
-      "kind": "feature",
-      "sphere": "thinking",
-      "distinctive": true,
-      "why": "Критичность нарушена в сторону гиперкритичности.",
       "verified": false
     },
     {
@@ -5239,8 +5876,8 @@
       ],
       "kind": "feature",
       "sphere": "thinking",
-      "distinctive": true,
-      "why": "Доступна абстракция. Отличает мании от психоза, где нарушены все операции.",
+      "distinctive": false,
+      "why": "Сохранность категориального строя отличает манию от психоза, но она есть и при депрессии, и при личностно-аномальном ППС.",
       "verified": false
     },
     {
@@ -5262,7 +5899,7 @@
       "categoryIds": [
         "pps-oligo"
       ],
-      "kind": "core",
+      "kind": "feature",
       "sphere": "thinking",
       "distinctive": true,
       "why": "Ядро олигофренического ППС: недоразвитие познания и личности в целом.",
@@ -5434,11 +6071,12 @@
       "id": "c-04063",
       "text": "Снижение работоспособности и интеллекта",
       "categoryIds": [
-        "pps-organic"
+        "pps-organic",
+        "pps-oligo"
       ],
-      "kind": "core",
+      "kind": "feature",
       "sphere": "thinking",
-      "distinctive": true,
+      "distinctive": false,
       "why": "Ядро органического ППС.",
       "verified": false,
       "full": "Снижение умственной работоспособности и интеллекта"
@@ -5542,7 +6180,8 @@
         "pps-organic",
         "pps-depressive",
         "pps-epileptic",
-        "pps-psychotic"
+        "pps-psychotic",
+        "pps-schizo"
       ],
       "kind": "feature",
       "sphere": "thinking",
@@ -5645,7 +6284,8 @@
       "text": "Преобладание гедонистических мотивов",
       "categoryIds": [
         "pps-organic",
-        "pps-manic"
+        "pps-manic",
+        "pps-pers-excit"
       ],
       "kind": "feature",
       "sphere": "motivation",
@@ -5865,7 +6505,9 @@
         "pps-epileptic",
         "pps-oligo",
         "pps-depressive",
-        "pps-organic"
+        "pps-organic",
+        "pps-psychasthenic",
+        "pps-psychotic"
       ],
       "kind": "feature",
       "sphere": "attention",
@@ -5880,12 +6522,12 @@
         "pps-pers-excit",
         "pps-pers-torpid"
       ],
-      "kind": "core",
+      "kind": "feature",
       "sphere": "behavior",
       "distinctive": false,
       "why": "Ядро личностно-аномального ППС (психопатий).",
       "verified": false,
-      "full": "Эмоциональная обусловленность поведения, сниженная критичность"
+      "full": "Эмоциональная обусловленность поведения (ядро личностно-аномального ППС)."
     },
     {
       "id": "c-04098",
@@ -5929,8 +6571,7 @@
       "id": "c-04101",
       "text": "Экстрапунитивная реакция на критику",
       "categoryIds": [
-        "pps-pers-excit",
-        "pps-organic"
+        "pps-pers-excit"
       ],
       "kind": "feature",
       "sphere": "emotions",
@@ -6185,19 +6826,6 @@
       "full": "Нужно чувство безопасности в эксперименте"
     },
     {
-      "id": "c-04122",
-      "text": "Критичность сохранна или чрезмерна",
-      "categoryIds": [
-        "pps-pers-torpid"
-      ],
-      "kind": "feature",
-      "sphere": "thinking",
-      "distinctive": true,
-      "why": "Критичность не нарушена, возможна сверхкритичность.",
-      "verified": false,
-      "full": "Критичность сохранна или сверхкритичность"
-    },
-    {
       "id": "c-04123",
       "text": "Нарушена социальная адаптация",
       "categoryIds": [
@@ -6206,7 +6834,7 @@
       "kind": "feature",
       "sphere": "behavior",
       "distinctive": true,
-      "why": "Заострение тревожных черт определяет мировосприятие.",
+      "why": "Заострение тревожных черт нарушает адаптацию в социуме.",
       "verified": false
     },
     {
@@ -6365,11 +6993,12 @@
       "id": "c-04136",
       "text": "Страдает оперативная память",
       "categoryIds": [
-        "pps-neurasthenic"
+        "pps-neurasthenic",
+        "pps-depressive"
       ],
       "kind": "feature",
       "sphere": "memory",
-      "distinctive": true,
+      "distinctive": false,
       "why": "Нарушен произвольный компонент памяти.",
       "verified": false
     },
@@ -6572,26 +7201,16 @@
     },
     {
       "id": "c-04153",
-      "text": "Гиперкритичность",
+      "text": "Гиперкритичность, сверхкритичность",
       "categoryIds": [
-        "pps-psychasthenic"
+        "pps-psychasthenic",
+        "pps-pers-torpid",
+        "pps-depressive"
       ],
       "kind": "feature",
       "sphere": "thinking",
-      "distinctive": true,
+      "distinctive": false,
       "why": "Сверхкритичное отношение к себе.",
-      "verified": false
-    },
-    {
-      "id": "c-04154",
-      "text": "При неудачах работает ещё хуже",
-      "categoryIds": [
-        "pps-psychasthenic"
-      ],
-      "kind": "feature",
-      "sphere": "behavior",
-      "distinctive": true,
-      "why": "Реакция на неудачу.",
       "verified": false
     },
     {
@@ -6600,7 +7219,7 @@
       "categoryIds": [
         "pps-psychotic"
       ],
-      "kind": "core",
+      "kind": "feature",
       "sphere": "thinking",
       "distinctive": true,
       "why": "Ядро психогенно-психотического ППС.",
@@ -6762,7 +7381,7 @@
       "kind": "feature",
       "sphere": "memory",
       "distinctive": true,
-      "why": "Нарушена долговременная память.",
+      "why": "Нарушена память: хаотичная кривая запоминания при психозе.",
       "verified": false
     },
     {
@@ -6784,7 +7403,6 @@
         "triad-jaspers"
       ],
       "kind": "example",
-      "sphere": "behavior",
       "distinctive": true,
       "why": "Расстройство возникает вследствие психической травмы.",
       "verified": false
@@ -6796,7 +7414,6 @@
         "triad-jaspers"
       ],
       "kind": "example",
-      "sphere": "thinking",
       "distinctive": true,
       "why": "Содержание тематически связано с ситуацией и понятно из неё.",
       "verified": false
@@ -6808,7 +7425,6 @@
         "triad-jaspers"
       ],
       "kind": "example",
-      "sphere": "behavior",
       "distinctive": true,
       "why": "Состояние ослабевает, когда травма теряет актуальность.",
       "verified": false
@@ -6820,7 +7436,6 @@
         "psychoses-types"
       ],
       "kind": "example",
-      "sphere": "behavior",
       "distinctive": true,
       "why": "Один из трёх видов психогенных психозов.",
       "verified": false
@@ -6832,7 +7447,6 @@
         "psychoses-types"
       ],
       "kind": "example",
-      "sphere": "behavior",
       "distinctive": true,
       "why": "Один из трёх видов психогенных психозов.",
       "verified": false
@@ -6844,7 +7458,6 @@
         "psychoses-types"
       ],
       "kind": "example",
-      "sphere": "behavior",
       "distinctive": true,
       "why": "Один из трёх видов психогенных психозов.",
       "verified": false
@@ -6856,7 +7469,6 @@
         "hysteric-psychoses"
       ],
       "kind": "example",
-      "sphere": "behavior",
       "distinctive": true,
       "why": "Форма истерического психоза.",
       "verified": false
@@ -6868,7 +7480,6 @@
         "hysteric-psychoses"
       ],
       "kind": "example",
-      "sphere": "behavior",
       "distinctive": true,
       "why": "Форма истерического психоза.",
       "verified": false
@@ -6880,7 +7491,6 @@
         "hysteric-psychoses"
       ],
       "kind": "example",
-      "sphere": "behavior",
       "distinctive": true,
       "why": "Форма истерического психоза.",
       "verified": false
@@ -6892,7 +7502,6 @@
         "hysteric-psychoses"
       ],
       "kind": "example",
-      "sphere": "behavior",
       "distinctive": true,
       "why": "Форма истерического психоза.",
       "verified": false
@@ -6904,7 +7513,6 @@
         "hysteric-psychoses"
       ],
       "kind": "example",
-      "sphere": "behavior",
       "distinctive": true,
       "why": "Форма истерического психоза.",
       "verified": false
@@ -6916,7 +7524,6 @@
         "hysteric-psychoses"
       ],
       "kind": "example",
-      "sphere": "behavior",
       "distinctive": true,
       "why": "Форма истерического психоза.",
       "verified": false
@@ -7328,7 +7935,7 @@
     },
     {
       "id": "c-0527",
-      "text": "Переключаемость при этом снижена",
+      "text": "Прикован к объекту внимания",
       "categoryIds": [
         "dis-fixation"
       ],
@@ -7339,7 +7946,8 @@
         "file": "exam.md",
         "line": 487
       },
-      "verified": false
+      "verified": false,
+      "full": "Патологическая «прикованность»: концентрация на несуществующем или несущественном объекте."
     },
     {
       "id": "c-0528",
@@ -7458,36 +8066,6 @@
       "kind": "feature",
       "sphere": "attention",
       "why": "При органических нарушениях (ЧМТ) страдают операциональная и динамическая стороны.",
-      "source": {
-        "file": "exam.md",
-        "line": 491
-      },
-      "verified": false
-    },
-    {
-      "id": "c-0536",
-      "text": "Нарушения при черепно-мозговой травме",
-      "categoryIds": [
-        "att-organic"
-      ],
-      "kind": "feature",
-      "sphere": "attention",
-      "why": "При органических нарушениях (ЧМТ) страдают операциональная и динамическая стороны.",
-      "source": {
-        "file": "exam.md",
-        "line": 491
-      },
-      "verified": false
-    },
-    {
-      "id": "c-0537",
-      "text": "На первом плане истощаемость",
-      "categoryIds": [
-        "att-vascular"
-      ],
-      "kind": "feature",
-      "sphere": "attention",
-      "why": "Истощаемость, «мерцание» и улучшение после отдыха — сосудистые больные.",
       "source": {
         "file": "exam.md",
         "line": 491
@@ -8032,41 +8610,11 @@
       "verified": false
     },
     {
-      "id": "c-0574",
-      "text": "Через силу выполнить не может",
-      "categoryIds": [
-        "att-fatigue"
-      ],
-      "kind": "feature",
-      "sphere": "attention",
-      "why": "Через силу выполнить не может — утомление.",
-      "source": {
-        "file": "exam.md",
-        "line": 511
-      },
-      "verified": false
-    },
-    {
-      "id": "c-0575",
-      "text": "У здоровых есть только утомляемость",
-      "categoryIds": [
-        "att-fatigue"
-      ],
-      "kind": "feature",
-      "sphere": "attention",
-      "why": "Через силу выполнить не может — утомление.",
-      "source": {
-        "file": "exam.md",
-        "line": 485
-      },
-      "verified": false
-    },
-    {
       "id": "c-0576",
-      "text": "Выявляется заданием «через силу»",
+      "text": "Проверка заданием «через силу»",
       "full": "Пресыщение отличают от утомления заданием: если может сделать через силу — пресыщение, если не может — утомление.",
       "categoryIds": [
-        "att-fatigue"
+        "att-satiation"
       ],
       "kind": "feature",
       "sphere": "attention",
@@ -8135,6 +8683,22 @@
       "source": {
         "file": "exam.md",
         "line": 523
+      },
+      "verified": false
+    },
+    {
+      "id": "c-581",
+      "text": "Типично после травмы мозга",
+      "full": "Органические нарушения внимания, в том числе после ЧМТ.",
+      "categoryIds": [
+        "att-organic"
+      ],
+      "kind": "feature",
+      "sphere": "attention",
+      "why": "При органических нарушениях (ЧМТ) страдают операциональная и динамическая стороны внимания.",
+      "source": {
+        "file": "exam.md",
+        "line": 491
       },
       "verified": false
     },
@@ -8448,7 +9012,7 @@
     },
     {
       "id": "c-0622",
-      "text": "Оценка характера ассоциаций",
+      "text": "Проверка через 40 мин по карточке",
       "categoryIds": [
         "mm-leontiev"
       ],
@@ -8458,7 +9022,8 @@
         "file": "exam.md",
         "line": 581
       },
-      "verified": false
+      "verified": false,
+      "full": "Проверка памяти спустя 40 минут: показывается карточка, нужно воспроизвести слово."
     },
     {
       "id": "c-0623",
@@ -8578,7 +9143,7 @@
     },
     {
       "id": "c-0631",
-      "text": "Кривая не имеет роста",
+      "text": "Держится на 5–6 словах, без роста",
       "categoryIds": [
         "curve-plateau"
       ],
@@ -9063,7 +9628,7 @@
     },
     {
       "id": "c-0663",
-      "text": "Умеренная абстрактность",
+      "text": "Образ по смыслу близок понятию",
       "categoryIds": [
         "kher-adequate"
       ],
@@ -9074,7 +9639,8 @@
         "file": "exam.md",
         "line": 597
       },
-      "verified": false
+      "verified": false,
+      "full": "Содержательная близость образа и понятия, умеренная абстрактность."
     },
     {
       "id": "c-0664",
@@ -9457,8 +10023,8 @@
     },
     {
       "id": "c-0689",
-      "text": "Критика тестирования, самокритика",
-      "full": "Спонтанные высказывания по ходу исследования: разъяснения, критика тестирования, самокритика.",
+      "text": "Критикует саму процедуру",
+      "full": "Спонтанные высказывания: разъяснения, критика тестирования, самокритика.",
       "categoryIds": [
         "picto-neurosis"
       ],
@@ -10030,7 +10596,7 @@
     },
     {
       "id": "c-06127",
-      "text": "Слово увязывается с конкретным понятием",
+      "text": "Слово увязывается с понятием",
       "categoryIds": [
         "mediation-norm"
       ],
@@ -10041,7 +10607,8 @@
         "file": "exam.md",
         "line": 635
       },
-      "verified": false
+      "verified": false,
+      "full": "При опосредовании слово увязывается с конкретным понятием."
     },
     {
       "id": "c-06128",
@@ -10165,7 +10732,7 @@
     },
     {
       "id": "c-06136",
-      "text": "Темп запоминания снижается",
+      "text": "При депрессии темп запоминания ниже",
       "categoryIds": [
         "ms-affective"
       ],
@@ -10317,7 +10884,7 @@
     },
     {
       "id": "c-06146",
-      "text": "Нарушения возможны только в эксперименте",
+      "text": "Изменения может выявить исследование",
       "full": "Объективные изменения памяти не характерны, хотя могут быть выявлены в исследовании.",
       "categoryIds": [
         "ms-neurosis"
@@ -10455,7 +11022,7 @@
     },
     {
       "id": "c-06155",
-      "text": "После болезни или операции",
+      "text": "Не запоминает новое после операции",
       "categoryIds": [
         "amn-antero"
       ],
@@ -10470,7 +11037,7 @@
     },
     {
       "id": "c-06156",
-      "text": "Текущие события не запоминаются",
+      "text": "Помнит начало ВОВ, не помнит завтрак",
       "categoryIds": [
         "amn-korsakov"
       ],
@@ -10481,11 +11048,12 @@
         "file": "exam.md",
         "line": 623
       },
-      "verified": false
+      "verified": false,
+      "full": "Пример из конспекта: больной помнит, когда началась ВОВ, но не помнит, что ел на завтрак."
     },
     {
       "id": "c-06157",
-      "text": "Прошлое помнится лучше",
+      "text": "Часто при алкогольной интоксикации",
       "categoryIds": [
         "amn-korsakov"
       ],
@@ -10496,7 +11064,8 @@
         "file": "exam.md",
         "line": 623
       },
-      "verified": false
+      "verified": false,
+      "full": "Бывает при тяжёлых алкогольных интоксикациях и других диффузных поражениях мозга."
     },
     {
       "id": "c-06158",
@@ -11059,21 +11628,6 @@
       "verified": false
     },
     {
-      "id": "c-0711",
-      "text": "«Зонт нужен, когда идёт дождь»",
-      "categoryIds": [
-        "gen-concrete"
-      ],
-      "kind": "example",
-      "sphere": "thinking",
-      "why": "Предмет привязан к конкретной ситуации (дождь), а не к общей функции: конкретно-ситуационный уровень.",
-      "source": {
-        "file": "exam.md",
-        "line": 775
-      },
-      "verified": false
-    },
-    {
       "id": "c-0712",
       "text": "Связь по общей ситуации",
       "full": "Предметы связаны ситуацией, в которой они встречаются.",
@@ -11348,7 +11902,7 @@
     },
     {
       "id": "c-0730",
-      "text": "«Тёплый ветер» — дерево с персиками",
+      "text": "«Тёплый ветер»: персики пахнут теплом",
       "categoryIds": [
         "lat-olfactory"
       ],
@@ -11408,7 +11962,7 @@
     },
     {
       "id": "c-0734",
-      "text": "Стрелка: «это поможет мне вспомнить»",
+      "text": "«Справа» → «справедливость»",
       "categoryIds": [
         "lat-syntactic"
       ],
@@ -11419,7 +11973,8 @@
         "file": "exam.md",
         "line": 697
       },
-      "verified": false
+      "verified": false,
+      "full": "К слову «справедливость» рисует стрелку: «Эта стрелка справа, это поможет мне вспомнить»."
     },
     {
       "id": "c-0735",
@@ -11453,7 +12008,7 @@
     },
     {
       "id": "c-0737",
-      "text": "Связи по перцептивным свойствам",
+      "text": "Связи по общему наглядному свойству",
       "categoryIds": [
         "op-lowering"
       ],
@@ -11578,7 +12133,7 @@
     },
     {
       "id": "c-0745",
-      "text": "Трудно отнести предмет к классу",
+      "text": "Не меняет способ классификации",
       "categoryIds": [
         "op-categorial"
       ],
@@ -11608,8 +12163,8 @@
     },
     {
       "id": "c-0747",
-      "text": "Нарушение связано с шизофренией",
-      "full": "Расстройство категориального строя может быть связано с такими состояниями, как шизофрения.",
+      "text": "«Чёрно-белое» мышление",
+      "full": "Категориальный строй может проявляться как когнитивное предубеждение «чёрно-белого мышления».",
       "categoryIds": [
         "op-categorial"
       ],
@@ -11900,7 +12455,7 @@
     },
     {
       "id": "c-0766",
-      "text": "Не может назвать верный ответ",
+      "text": "Не может выбрать из своих вариантов",
       "full": "Если человек выбирает из вариантов — это своеобразие мышления; если не может ответить — разноплановость.",
       "categoryIds": [
         "mot-diverse"
@@ -11961,7 +12516,7 @@
     },
     {
       "id": "c-0770",
-      "text": "Уходит в сторону от предмета рассуждения",
+      "text": "Скачет по своим ассоциациям",
       "categoryIds": [
         "mot-reasoning"
       ],
@@ -11972,7 +12527,8 @@
         "file": "exam.md",
         "line": 791
       },
-      "verified": false
+      "verified": false,
+      "full": "Постоянно уходит в сторону от предмета рассуждения, скачет по своим ассоциациям."
     },
     {
       "id": "c-0771",
@@ -12276,8 +12832,8 @@
     },
     {
       "id": "c-0791",
-      "text": "Изучает анализ и синтез",
-      "full": "Направленность: изучение аналитико-синтетической деятельности, умение строить обобщения.",
+      "text": "Три предмета назвать одним словом",
+      "full": "Нужно назвать лишний предмет и сказать, как назвать остальные три.",
       "categoryIds": [
         "m-exclusion"
       ],
@@ -12558,7 +13114,7 @@
     },
     {
       "id": "c-07111",
-      "text": "Логические связи между понятиями",
+      "text": "Простые логические связи понятий",
       "full": "Направленность: понимание логических связей и отношений между понятиями.",
       "categoryIds": [
         "m-simple"
@@ -12714,7 +13270,7 @@
     },
     {
       "id": "c-07122",
-      "text": "Признак симуляции болезни",
+      "text": "Пересказ нарочито искажён",
       "categoryIds": [
         "retell-simul"
       ],
@@ -12724,7 +13280,8 @@
         "file": "exam.md",
         "line": 731
       },
-      "verified": false
+      "verified": false,
+      "full": "Признак симуляции болезни: ошибка подчёркнуто противоречит рассказу."
     },
     {
       "id": "c-07123",
@@ -12742,7 +13299,7 @@
     },
     {
       "id": "c-07124",
-      "text": "Наглядно-образное (до 3 лет)",
+      "text": "Наглядно-образное мышление",
       "categoryIds": [
         "age-levels"
       ],
@@ -12753,11 +13310,12 @@
         "file": "exam.md",
         "line": 775
       },
-      "verified": false
+      "verified": false,
+      "full": "Возникает до 3 лет."
     },
     {
       "id": "c-07125",
-      "text": "Функциональное (4–5 лет)",
+      "text": "Функциональное мышление",
       "categoryIds": [
         "age-levels"
       ],
@@ -12768,11 +13326,12 @@
         "file": "exam.md",
         "line": 775
       },
-      "verified": false
+      "verified": false,
+      "full": "Появляется к 4–5 годам."
     },
     {
       "id": "c-07126",
-      "text": "Конкретно-ситуационное (6–7 лет)",
+      "text": "Конкретно-ситуационное мышление",
       "categoryIds": [
         "age-levels"
       ],
@@ -12783,11 +13342,12 @@
         "file": "exam.md",
         "line": 775
       },
-      "verified": false
+      "verified": false,
+      "full": "Появляется в 6–7 лет."
     },
     {
       "id": "c-07127",
-      "text": "Абстрактно-логическое (к 12 годам)",
+      "text": "Абстрактно-логическое мышление",
       "categoryIds": [
         "age-levels"
       ],
@@ -12798,7 +13358,8 @@
         "file": "exam.md",
         "line": 775
       },
-      "verified": false
+      "verified": false,
+      "full": "Появляется примерно к 12 годам."
     },
     {
       "id": "c-07128",
@@ -13144,17 +13705,6 @@
       "full": "Устойчивость контакта на протяжении беседы"
     },
     {
-      "id": "c-08019",
-      "text": "Контакт: легко, формально, с недоверием",
-      "categoryIds": [
-        "s08-beh-contact"
-      ],
-      "kind": "feature",
-      "why": "Характеристика контакта.",
-      "verified": false,
-      "full": "Форма контакта: легко, формально, с недоверием"
-    },
-    {
       "id": "c-08020",
       "text": "Мотивация",
       "categoryIds": [
@@ -13276,7 +13826,8 @@
       "id": "c-08031",
       "text": "Заинтересованность",
       "categoryIds": [
-        "s08-motiv-var"
+        "s08-motiv-var",
+        "s08-beh-attitude"
       ],
       "kind": "feature",
       "why": "Вариант мотивации.",
@@ -13286,7 +13837,8 @@
       "id": "c-08032",
       "text": "Формальное согласие",
       "categoryIds": [
-        "s08-motiv-var"
+        "s08-motiv-var",
+        "s08-beh-attitude"
       ],
       "kind": "feature",
       "why": "Вариант мотивации.",
@@ -13296,7 +13848,8 @@
       "id": "c-08033",
       "text": "Отказ",
       "categoryIds": [
-        "s08-motiv-var"
+        "s08-motiv-var",
+        "s08-beh-attitude"
       ],
       "kind": "feature",
       "why": "Вариант мотивации.",
@@ -13306,7 +13859,8 @@
       "id": "c-08034",
       "text": "Негативизм",
       "categoryIds": [
-        "s08-motiv-var"
+        "s08-motiv-var",
+        "s08-beh-attitude"
       ],
       "kind": "feature",
       "why": "Вариант мотивации.",
@@ -13316,7 +13870,8 @@
       "id": "c-08035",
       "text": "Замечает и сам исправляет",
       "categoryIds": [
-        "s08-error-var"
+        "s08-error-var",
+        "s08-beh-activity"
       ],
       "kind": "feature",
       "why": "Вариант отношения к ошибкам.",
@@ -13326,7 +13881,8 @@
       "id": "c-08036",
       "text": "Замечает после указания психолога",
       "categoryIds": [
-        "s08-error-var"
+        "s08-error-var",
+        "s08-beh-activity"
       ],
       "kind": "feature",
       "why": "Вариант отношения к ошибкам.",
@@ -13336,7 +13892,8 @@
       "id": "c-08037",
       "text": "Не замечает и некритичен",
       "categoryIds": [
-        "s08-error-var"
+        "s08-error-var",
+        "s08-beh-activity"
       ],
       "kind": "feature",
       "why": "Вариант отношения к ошибкам.",
@@ -13346,7 +13903,8 @@
       "id": "c-08038",
       "text": "Напряжённый",
       "categoryIds": [
-        "s08-mood-var"
+        "s08-mood-var",
+        "s08-beh-emotion"
       ],
       "kind": "feature",
       "why": "Вариант эмоционального фона.",
@@ -13356,7 +13914,8 @@
       "id": "c-08039",
       "text": "Тревожный",
       "categoryIds": [
-        "s08-mood-var"
+        "s08-mood-var",
+        "s08-beh-emotion"
       ],
       "kind": "feature",
       "why": "Вариант эмоционального фона.",
@@ -13366,7 +13925,8 @@
       "id": "c-08040",
       "text": "Подавленный",
       "categoryIds": [
-        "s08-mood-var"
+        "s08-mood-var",
+        "s08-beh-emotion"
       ],
       "kind": "feature",
       "why": "Вариант эмоционального фона.",
@@ -13376,7 +13936,8 @@
       "id": "c-08041",
       "text": "Благодушный",
       "categoryIds": [
-        "s08-mood-var"
+        "s08-mood-var",
+        "s08-beh-emotion"
       ],
       "kind": "feature",
       "why": "Вариант эмоционального фона.",
@@ -13386,7 +13947,8 @@
       "id": "c-08042",
       "text": "Эйфоричный",
       "categoryIds": [
-        "s08-mood-var"
+        "s08-mood-var",
+        "s08-beh-emotion"
       ],
       "kind": "feature",
       "why": "Вариант эмоционального фона.",
@@ -13396,7 +13958,8 @@
       "id": "c-08043",
       "text": "Лабильный",
       "categoryIds": [
-        "s08-mood-var"
+        "s08-mood-var",
+        "s08-beh-emotion"
       ],
       "kind": "feature",
       "why": "Вариант эмоционального фона.",
@@ -13421,17 +13984,6 @@
       "kind": "feature",
       "why": "Что выделяется в заключении.",
       "verified": false
-    },
-    {
-      "id": "c-08046",
-      "text": "Признаки повышенной утомляемости",
-      "categoryIds": [
-        "s08-concl-include"
-      ],
-      "kind": "feature",
-      "why": "Что выделяется в заключении.",
-      "verified": false,
-      "full": "Признаки повышенной утомляемости или их отсутствие"
     },
     {
       "id": "c-08047",
@@ -13536,7 +14088,7 @@
         "s08-concl-unint"
       ],
       "kind": "feature",
-      "why": "Это отмечается в заключении.",
+      "why": "Если пациент в остром психозе, в заключении отмечают, что он недоступен для исследования.",
       "verified": false,
       "full": "Острый психоз: пациент недоступен для исследования"
     },
@@ -13562,6 +14114,619 @@
       "full": "Причина: ППС психотической дезорганизации"
     },
     {
+      "id": "c-08059",
+      "text": "Контакт активный или пассивный",
+      "categoryIds": [
+        "s08-beh-contact"
+      ],
+      "kind": "feature",
+      "why": "Характеристика способности к контакту: активность вступления в него.",
+      "verified": false
+    },
+    {
+      "id": "c-0901",
+      "text": "Снижение ясности сознания",
+      "categoryIds": [
+        "cs-stupor"
+      ],
+      "kind": "feature",
+      "why": "Снижена ясность сознания, слабые раздражители не воспринимаются — оглушение.",
+      "source": {
+        "file": "exam.md",
+        "line": 847
+      },
+      "verified": false
+    },
+    {
+      "id": "c-0902",
+      "text": "Опустошение психики",
+      "categoryIds": [
+        "cs-stupor"
+      ],
+      "kind": "feature",
+      "why": "Снижение ясности и опустошение психики — оглушение; в отличие от сумеречного состояния, не внезапное.",
+      "source": {
+        "file": "exam.md",
+        "line": 847
+      },
+      "verified": false
+    },
+    {
+      "id": "c-0903",
+      "text": "Слабые раздражители не воспринимаются",
+      "full": "Восприятие слабых раздражителей затруднено.",
+      "categoryIds": [
+        "cs-stupor"
+      ],
+      "kind": "feature",
+      "why": "Снижена ясность сознания, слабые раздражители не воспринимаются — оглушение.",
+      "source": {
+        "file": "exam.md",
+        "line": 847
+      },
+      "verified": false
+    },
+    {
+      "id": "c-0904",
+      "text": "Наплыв ярких зрительных галлюцинаций",
+      "categoryIds": [
+        "cs-delirium"
+      ],
+      "kind": "feature",
+      "why": "Яркие зрительные галлюцинации и возбуждение — делирий.",
+      "source": {
+        "file": "exam.md",
+        "line": 849
+      },
+      "verified": false
+    },
+    {
+      "id": "c-0905",
+      "text": "Двигательное возбуждение",
+      "categoryIds": [
+        "cs-delirium"
+      ],
+      "kind": "feature",
+      "why": "Яркие зрительные галлюцинации и возбуждение — делирий.",
+      "source": {
+        "file": "exam.md",
+        "line": 849
+      },
+      "verified": false
+    },
+    {
+      "id": "c-0907",
+      "text": "Растерянность",
+      "categoryIds": [
+        "cs-amentia"
+      ],
+      "kind": "feature",
+      "why": "Растерянность и полная дезинтеграция психики — аменция.",
+      "source": {
+        "file": "exam.md",
+        "line": 851
+      },
+      "verified": false
+    },
+    {
+      "id": "c-0908",
+      "text": "Дезинтеграция психической деятельности",
+      "full": "Полная дезинтеграция психической деятельности.",
+      "categoryIds": [
+        "cs-amentia"
+      ],
+      "kind": "feature",
+      "why": "Растерянность и полная дезинтеграция психики — аменция.",
+      "source": {
+        "file": "exam.md",
+        "line": 851
+      },
+      "verified": false
+    },
+    {
+      "id": "c-0909",
+      "text": "Несогласованность мыслей",
+      "categoryIds": [
+        "cs-amentia"
+      ],
+      "kind": "feature",
+      "why": "Растерянность и полная дезинтеграция психики — аменция.",
+      "source": {
+        "file": "exam.md",
+        "line": 851
+      },
+      "verified": false
+    },
+    {
+      "id": "c-0910",
+      "text": "Отрешён от реальности",
+      "categoryIds": [
+        "cs-oneiroid"
+      ],
+      "kind": "feature",
+      "why": "Отрешённость и фантастические видения с фрагментами реального — онейроид.",
+      "source": {
+        "file": "exam.md",
+        "line": 853
+      },
+      "verified": false
+    },
+    {
+      "id": "c-0911",
+      "text": "Фантастические видения",
+      "categoryIds": [
+        "cs-oneiroid"
+      ],
+      "kind": "feature",
+      "why": "Отрешённость и фантастические видения с фрагментами реального — онейроид.",
+      "source": {
+        "file": "exam.md",
+        "line": 853
+      },
+      "verified": false
+    },
+    {
+      "id": "c-0912",
+      "text": "Видения смешаны с реальным миром",
+      "categoryIds": [
+        "cs-oneiroid"
+      ],
+      "kind": "feature",
+      "why": "Отрешённость и фантастические видения с фрагментами реального — онейроид.",
+      "source": {
+        "file": "exam.md",
+        "line": 853
+      },
+      "verified": false
+    },
+    {
+      "id": "c-0913",
+      "text": "Внезапно, с наплывом страха и агрессии",
+      "categoryIds": [
+        "cs-twilight"
+      ],
+      "kind": "feature",
+      "why": "Внезапная утрата ясности, автоматизированные действия, амнезия эпизода — сумеречное состояние.",
+      "source": {
+        "file": "exam.md",
+        "line": 855
+      },
+      "verified": false,
+      "full": "Внезапно утрачивается ясность сознания, возникают дезориентация и наплывы страха, тоски или агрессии."
+    },
+    {
+      "id": "c-0914",
+      "text": "Дезориентация, страх, тоска, агрессия",
+      "categoryIds": [
+        "cs-twilight"
+      ],
+      "kind": "feature",
+      "why": "Внезапная утрата ясности, автоматизированные действия, амнезия эпизода — сумеречное состояние.",
+      "source": {
+        "file": "exam.md",
+        "line": 855
+      },
+      "verified": false
+    },
+    {
+      "id": "c-0915",
+      "text": "Выполняет привычные автоматизмы",
+      "full": "Человек продолжает выполнять привычные автоматизированные действия.",
+      "categoryIds": [
+        "cs-twilight"
+      ],
+      "kind": "feature",
+      "why": "Внезапная утрата ясности, автоматизированные действия, амнезия эпизода — сумеречное состояние.",
+      "source": {
+        "file": "exam.md",
+        "line": 855
+      },
+      "verified": false
+    },
+    {
+      "id": "c-0916",
+      "text": "Не помнит эпизод",
+      "categoryIds": [
+        "cs-twilight"
+      ],
+      "kind": "feature",
+      "why": "Внезапная утрата ясности, автоматизированные действия, амнезия эпизода — сумеречное состояние.",
+      "source": {
+        "file": "exam.md",
+        "line": 855
+      },
+      "verified": false
+    },
+    {
+      "id": "c-0917",
+      "text": "Бывает при эпилепсии",
+      "categoryIds": [
+        "cs-twilight"
+      ],
+      "kind": "feature",
+      "why": "Внезапная утрата ясности, автоматизированные действия, амнезия эпизода — сумеречное состояние.",
+      "source": {
+        "file": "exam.md",
+        "line": 855
+      },
+      "verified": false
+    },
+    {
+      "id": "c-0918",
+      "text": "«Ложное слабоумие»",
+      "categoryIds": [
+        "cs-pseudodem"
+      ],
+      "kind": "term",
+      "why": "Временные симптомы, как при деменции, но функциональные — псевдодеменция.",
+      "source": {
+        "file": "exam.md",
+        "line": 857
+      },
+      "verified": false
+    },
+    {
+      "id": "c-0919",
+      "text": "Симптомы деменции без органики",
+      "full": "Наблюдаются симптомы, схожие с деменцией, но они вызваны функциональными, а не органическими нарушениями.",
+      "categoryIds": [
+        "cs-pseudodem"
+      ],
+      "kind": "feature",
+      "why": "Временные симптомы, как при деменции, но функциональные — псевдодеменция.",
+      "source": {
+        "file": "exam.md",
+        "line": 857
+      },
+      "verified": false
+    },
+    {
+      "id": "c-0920",
+      "text": "После психотравмы, при депрессии",
+      "categoryIds": [
+        "cs-pseudodem"
+      ],
+      "kind": "feature",
+      "why": "Временные симптомы, как при деменции, но функциональные — псевдодеменция.",
+      "source": {
+        "file": "exam.md",
+        "line": 857
+      },
+      "verified": false
+    },
+    {
+      "id": "c-0921",
+      "text": "Полностью восстанавливается",
+      "full": "При устранении причин психическое здоровье полностью восстанавливается.",
+      "categoryIds": [
+        "cs-pseudodem"
+      ],
+      "kind": "feature",
+      "why": "Временные симптомы, как при деменции, но функциональные — псевдодеменция.",
+      "source": {
+        "file": "exam.md",
+        "line": 857
+      },
+      "verified": false
+    },
+    {
+      "id": "c-0922",
+      "text": "Отчуждённость от тела, мыслей, чувств",
+      "categoryIds": [
+        "cs-depers"
+      ],
+      "kind": "feature",
+      "why": "Отстранённость от собственного тела и чувств — деперсонализация.",
+      "source": {
+        "file": "exam.md",
+        "line": 859
+      },
+      "verified": false
+    },
+    {
+      "id": "c-0923",
+      "text": "Как робот или наблюдатель со стороны",
+      "categoryIds": [
+        "cs-depers"
+      ],
+      "kind": "feature",
+      "why": "Отстранённость от собственного тела и чувств — деперсонализация.",
+      "source": {
+        "file": "exam.md",
+        "line": 859
+      },
+      "verified": false
+    },
+    {
+      "id": "c-0924",
+      "text": "«Как в кино» или «через туман»",
+      "categoryIds": [
+        "cs-depers"
+      ],
+      "kind": "feature",
+      "why": "Отстранённость от собственного тела и чувств — деперсонализация.",
+      "source": {
+        "file": "exam.md",
+        "line": 859
+      },
+      "verified": false
+    },
+    {
+      "id": "c-0925",
+      "text": "Искажено чувство времени и пространства",
+      "categoryIds": [
+        "cs-depers"
+      ],
+      "kind": "feature",
+      "why": "Отстранённость от собственного тела и чувств — деперсонализация.",
+      "source": {
+        "file": "exam.md",
+        "line": 859
+      },
+      "verified": false
+    },
+    {
+      "id": "c-0926",
+      "text": "Дезориентировка",
+      "categoryIds": [
+        "jaspers"
+      ],
+      "kind": "term",
+      "why": "Это один из 4 критериев помрачения сознания по Ясперсу.",
+      "source": {
+        "file": "exam.md",
+        "line": 861
+      },
+      "verified": false
+    },
+    {
+      "id": "c-0927",
+      "text": "Отрешённость",
+      "categoryIds": [
+        "jaspers"
+      ],
+      "kind": "term",
+      "why": "Это один из 4 критериев помрачения сознания по Ясперсу.",
+      "source": {
+        "file": "exam.md",
+        "line": 861
+      },
+      "verified": false
+    },
+    {
+      "id": "c-0928",
+      "text": "Инкогерентность",
+      "categoryIds": [
+        "jaspers"
+      ],
+      "kind": "term",
+      "why": "Это один из 4 критериев помрачения сознания по Ясперсу.",
+      "source": {
+        "file": "exam.md",
+        "line": 861
+      },
+      "verified": false
+    },
+    {
+      "id": "c-0929",
+      "text": "Амнезия болезненных переживаний",
+      "categoryIds": [
+        "jaspers"
+      ],
+      "kind": "term",
+      "why": "Это один из 4 критериев помрачения сознания по Ясперсу.",
+      "source": {
+        "file": "exam.md",
+        "line": 861
+      },
+      "verified": false
+    },
+    {
+      "id": "c-0930",
+      "text": "Идеальное vs материальное",
+      "full": "Противопоставление идеального материальному.",
+      "categoryIds": [
+        "phil-conscious"
+      ],
+      "kind": "term",
+      "why": "Это одно из трёх значений сознания в философии.",
+      "source": {
+        "file": "exam.md",
+        "line": 841
+      },
+      "verified": false
+    },
+    {
+      "id": "c-0931",
+      "text": "Свойство высокоорганизованной материи",
+      "full": "С точки зрения происхождения — свойство высокоорганизованной материи.",
+      "categoryIds": [
+        "phil-conscious"
+      ],
+      "kind": "term",
+      "why": "Это одно из трёх значений сознания в философии.",
+      "source": {
+        "file": "exam.md",
+        "line": 841
+      },
+      "verified": false
+    },
+    {
+      "id": "c-0932",
+      "text": "Отражение бытия, преобразование мира",
+      "full": "С точки зрения отражения мира — отражение бытия в социально выработанных формах идеального, а также преобразование реальности.",
+      "categoryIds": [
+        "phil-conscious"
+      ],
+      "kind": "term",
+      "why": "Это одно из трёх значений сознания в философии.",
+      "source": {
+        "file": "exam.md",
+        "line": 841
+      },
+      "verified": false
+    },
+    {
+      "id": "c-0933",
+      "text": "Нарушено обобщение знаний о предмете",
+      "full": "Нарушение обобщения предшествующих знаний о предмете и слове в конкретно-чувственной форме.",
+      "categoryIds": [
+        "depers-gnostic"
+      ],
+      "kind": "feature",
+      "why": "Это нарушение, связанное с деперсонализацией.",
+      "source": {
+        "file": "exam.md",
+        "line": 871
+      },
+      "verified": false
+    },
+    {
+      "id": "c-0934",
+      "text": "Нет чувства принадлежности процессов «Я»",
+      "full": "Нарушение чувства принадлежности психических процессов к «Я».",
+      "categoryIds": [
+        "depers-gnostic"
+      ],
+      "kind": "feature",
+      "why": "Это нарушение, связанное с деперсонализацией.",
+      "source": {
+        "file": "exam.md",
+        "line": 871
+      },
+      "verified": false
+    },
+    {
+      "id": "c-0935",
+      "text": "Неадекватный эмоциональный фон",
+      "categoryIds": [
+        "depers-gnostic"
+      ],
+      "kind": "feature",
+      "why": "Это нарушение, связанное с деперсонализацией.",
+      "source": {
+        "file": "exam.md",
+        "line": 871
+      },
+      "verified": false
+    },
+    {
+      "id": "c-0937",
+      "text": "Идея о физическом недостатке",
+      "categoryIds": [
+        "dysmorphophobia",
+        "dysmorphomania"
+      ],
+      "kind": "feature",
+      "why": "Идеи о недостатке и стремление избавиться, пониженное настроение — дисморфофобия.",
+      "source": {
+        "file": "exam.md",
+        "line": 871
+      },
+      "verified": false
+    },
+    {
+      "id": "c-0938",
+      "text": "Идеи отношения",
+      "categoryIds": [
+        "dysmorphophobia"
+      ],
+      "kind": "feature",
+      "why": "Идеи о недостатке и стремление избавиться, пониженное настроение — дисморфофобия.",
+      "source": {
+        "file": "exam.md",
+        "line": 871
+      },
+      "verified": false
+    },
+    {
+      "id": "c-0939",
+      "text": "Пониженное настроение",
+      "categoryIds": [
+        "dysmorphophobia"
+      ],
+      "kind": "feature",
+      "why": "Идеи о недостатке и стремление избавиться, пониженное настроение — дисморфофобия.",
+      "source": {
+        "file": "exam.md",
+        "line": 871
+      },
+      "verified": false
+    },
+    {
+      "id": "c-0940",
+      "text": "Стремление избавиться от недостатка",
+      "categoryIds": [
+        "dysmorphophobia",
+        "dysmorphomania"
+      ],
+      "kind": "feature",
+      "why": "Идеи о недостатке и стремление избавиться, пониженное настроение — дисморфофобия.",
+      "source": {
+        "file": "exam.md",
+        "line": 871
+      },
+      "verified": false
+    },
+    {
+      "id": "c-0941",
+      "text": "Чрезвычайно упорное стремление устранить",
+      "categoryIds": [
+        "dysmorphomania"
+      ],
+      "kind": "feature",
+      "why": "Чрезвычайно упорное стремление устранить недостаток — дисморфомания.",
+      "source": {
+        "file": "exam.md",
+        "line": 871
+      },
+      "verified": false
+    },
+    {
+      "id": "c-0942",
+      "text": "Настаивают на пластических операциях",
+      "categoryIds": [
+        "dysmorphomania"
+      ],
+      "kind": "feature",
+      "why": "Чрезвычайно упорное стремление устранить недостаток — дисморфомания.",
+      "source": {
+        "file": "exam.md",
+        "line": 871
+      },
+      "verified": false
+    },
+    {
+      "id": "c-0943",
+      "text": "Стойкое неприятие себя",
+      "full": "Переживание не уровня «я не соответствую стандарту», а стойкое неприятие себя в принципе.",
+      "categoryIds": [
+        "dysmorphomania"
+      ],
+      "kind": "feature",
+      "why": "Чрезвычайно упорное стремление устранить недостаток — дисморфомания.",
+      "source": {
+        "file": "exam.md",
+        "line": 871
+      },
+      "verified": false
+    },
+    {
+      "id": "c-0990",
+      "text": "Яркие образы и возбуждение вместе",
+      "full": "Наплыв ярких зрительных галлюцинаций сочетается с двигательным возбуждением.",
+      "categoryIds": [
+        "cs-delirium"
+      ],
+      "kind": "feature",
+      "why": "Делирий: яркие зрительные галлюцинации плюс двигательное возбуждение.",
+      "source": {
+        "file": "exam.md",
+        "line": 849
+      },
+      "verified": false
+    },
+    {
       "id": "c-1001",
       "text": "На фоне страха, тревоги, напряжения",
       "categoryIds": [
@@ -13578,7 +14743,7 @@
     },
     {
       "id": "c-1002",
-      "text": "Неверная трактовка реальных стимулов",
+      "text": "Под влиянием сильных эмоций",
       "categoryIds": [
         "ill-affective"
       ],
@@ -13638,7 +14803,7 @@
     },
     {
       "id": "c-1006",
-      "text": "Не зависят от психики человека",
+      "text": "Не зависят от органов чувств и психики",
       "categoryIds": [
         "ill-physical"
       ],
@@ -13789,22 +14954,6 @@
       "verified": false
     },
     {
-      "id": "c-1016",
-      "text": "При помрачении сознания, деменциях",
-      "full": "Встречаются при синдромах помрачения сознания, деменциях, онейроиде; как правило, при острых бредовых и аффективных состояниях.",
-      "categoryIds": [
-        "pe-illusion"
-      ],
-      "kind": "feature",
-      "sphere": "perception",
-      "why": "Объект есть, восприятие его искажено — иллюзия.",
-      "source": {
-        "file": "exam.md",
-        "line": 891
-      },
-      "verified": false
-    },
-    {
       "id": "c-1017",
       "text": "Восприятие без объекта",
       "categoryIds": [
@@ -13911,7 +15060,8 @@
     },
     {
       "id": "c-1024",
-      "text": "Входят в галлюцинаторно-бредовые расстройства",
+      "text": "Входят в галлюцинаторно-бредовые",
+      "full": "Входят в галлюцинаторно-бредовые расстройства.",
       "categoryIds": [
         "pe-pseudo"
       ],
@@ -14002,21 +15152,6 @@
       "verified": false
     },
     {
-      "id": "c-1030",
-      "text": "Затруднено узнавание предметов и звуков",
-      "categoryIds": [
-        "agn-true"
-      ],
-      "kind": "term",
-      "sphere": "perception",
-      "why": "Затруднено узнавание предметов и звуков, не исправляется вниманием — истинная агнозия.",
-      "source": {
-        "file": "exam.md",
-        "line": 911
-      },
-      "verified": false
-    },
-    {
       "id": "c-1031",
       "text": "Не узнаёт, даже если просят всмотреться",
       "categoryIds": [
@@ -14079,7 +15214,7 @@
     },
     {
       "id": "c-1035",
-      "text": "При просьбе всмотреться начинает узнавать",
+      "text": "Если попросить всмотреться, узнаёт",
       "categoryIds": [
         "agn-pseudo"
       ],
@@ -14232,13 +15367,14 @@
     },
     {
       "id": "c-1045",
-      "text": "Не воспринимает форму (теменно-затылочная область)",
+      "text": "Не воспринимает структуру предмета",
+      "full": "Нарушения в теменно-затылочной области: не может воспринять форму предмета.",
       "categoryIds": [
         "side-oper-p"
       ],
       "kind": "feature",
       "sphere": "perception",
-      "why": "Поражение теменно-затылочной области нарушает восприятие структуры, форму предмета не воспринять.",
+      "why": "Нарушена операциональная сторона: страдает восприятие структуры и формы (теменно-затылочная область).",
       "source": {
         "file": "exam.md",
         "line": 911
@@ -14326,11 +15462,12 @@
       "text": "Агнозия движения",
       "full": "Неспособность узнавать или воспринимать движение предметов при нормальном зрении.",
       "categoryIds": [
-        "side-dyn-p"
+        "side-dyn-p",
+        "agn-visual"
       ],
       "kind": "term",
       "sphere": "perception",
-      "why": "Искажено восприятие движения, формы, величины — динамическая сторона.",
+      "why": "Нарушена динамическая сторона восприятия: не воспринимается движение. Это частный случай зрительной агнозии.",
       "source": {
         "file": "exam.md",
         "line": 923
@@ -14346,7 +15483,7 @@
       ],
       "kind": "term",
       "sphere": "perception",
-      "why": "Искажено восприятие движения, формы, величины — динамическая сторона.",
+      "why": "Мир кажется чужим, нереальным, изменённым — нарушение динамической стороны восприятия.",
       "source": {
         "file": "exam.md",
         "line": 923
@@ -14463,21 +15600,6 @@
     {
       "id": "c-1060",
       "text": "Нет гипотез на пятнах Роршаха",
-      "categoryIds": [
-        "perc-pick"
-      ],
-      "kind": "feature",
-      "sphere": "perception",
-      "why": "Эмоционально-душевная слепота и невозможность увидеть целое — болезнь Пика и прогрессивный паралич.",
-      "source": {
-        "file": "exam.md",
-        "line": 921
-      },
-      "verified": false
-    },
-    {
-      "id": "c-1061",
-      "text": "Не сличает действия с результатом",
       "categoryIds": [
         "perc-pick"
       ],
@@ -14613,6 +15735,1300 @@
         "line": 909
       },
       "verified": false
+    },
+    {
+      "id": "c-1090",
+      "text": "При острых бредовых и аффективных",
+      "full": "Встречаются при синдромах помрачения сознания, деменциях, онейроиде; как правило, при острых бредовых и аффективных состояниях.",
+      "categoryIds": [
+        "pe-illusion"
+      ],
+      "kind": "feature",
+      "sphere": "perception",
+      "why": "Иллюзия — искажение восприятия реального объекта; встречается при острых бредовых и аффективных состояниях.",
+      "source": {
+        "file": "exam.md",
+        "line": 891
+      },
+      "verified": false
+    },
+    {
+      "id": "c-1101",
+      "text": "Обеднение эмоциональной сферы",
+      "categoryIds": [
+        "em-obtuse"
+      ],
+      "kind": "feature",
+      "sphere": "emotion",
+      "why": "Обеднение и упрощение аффекта, нет выразительности — эмоциональная тупость.",
+      "source": {
+        "file": "exam.md",
+        "line": 931
+      },
+      "verified": false
+    },
+    {
+      "id": "c-1102",
+      "text": "Снижена интенсивность переживаний",
+      "categoryIds": [
+        "em-obtuse"
+      ],
+      "kind": "feature",
+      "sphere": "emotion",
+      "why": "Обеднение и упрощение аффекта, нет выразительности — эмоциональная тупость.",
+      "source": {
+        "file": "exam.md",
+        "line": 931
+      },
+      "verified": false
+    },
+    {
+      "id": "c-1103",
+      "text": "Нет выразительности лица и голоса",
+      "categoryIds": [
+        "em-obtuse"
+      ],
+      "kind": "feature",
+      "sphere": "emotion",
+      "why": "Обеднение и упрощение аффекта, нет выразительности — эмоциональная тупость.",
+      "source": {
+        "file": "exam.md",
+        "line": 931
+      },
+      "verified": false
+    },
+    {
+      "id": "c-1104",
+      "text": "Смех при грустных новостях",
+      "categoryIds": [
+        "em-parathymia"
+      ],
+      "kind": "example",
+      "sphere": "emotion",
+      "why": "Внутри грусть, снаружи смех: расходятся переживание и проявление — паратимия, а не просто неверная сила эмоции.",
+      "source": {
+        "file": "exam.md",
+        "line": 931
+      },
+      "verified": false
+    },
+    {
+      "id": "c-1105",
+      "text": "Улыбка при боли",
+      "categoryIds": [
+        "em-parathymia"
+      ],
+      "kind": "example",
+      "sphere": "emotion",
+      "why": "Эмоция не совпадает с внешним проявлением — паратимия.",
+      "source": {
+        "file": "exam.md",
+        "line": 931
+      },
+      "verified": false
+    },
+    {
+      "id": "c-1106",
+      "text": "Эмоция расходится с проявлением",
+      "full": "Несоответствие переживаемой эмоции её внешнему проявлению.",
+      "categoryIds": [
+        "em-parathymia"
+      ],
+      "kind": "feature",
+      "sphere": "emotion",
+      "why": "Эмоция не совпадает с внешним проявлением — паратимия.",
+      "source": {
+        "file": "exam.md",
+        "line": 931
+      },
+      "verified": false
+    },
+    {
+      "id": "c-1107",
+      "text": "Сила эмоции не соответствует ситуации",
+      "categoryIds": [
+        "em-inadequate"
+      ],
+      "kind": "feature",
+      "sphere": "emotion",
+      "why": "Эмоция не подходит ситуации по силе или направленности.",
+      "source": {
+        "file": "exam.md",
+        "line": 931
+      },
+      "verified": false
+    },
+    {
+      "id": "c-1108",
+      "text": "Знак эмоции не соответствует ситуации",
+      "categoryIds": [
+        "em-inadequate"
+      ],
+      "kind": "feature",
+      "sphere": "emotion",
+      "why": "Эмоция не подходит ситуации по силе или направленности.",
+      "source": {
+        "file": "exam.md",
+        "line": 931
+      },
+      "verified": false
+    },
+    {
+      "id": "c-1109",
+      "text": "Нарушена направленность эмоции",
+      "categoryIds": [
+        "em-inadequate"
+      ],
+      "kind": "feature",
+      "sphere": "emotion",
+      "why": "Эмоция не подходит ситуации по силе или направленности.",
+      "source": {
+        "file": "exam.md",
+        "line": 931
+      },
+      "verified": false
+    },
+    {
+      "id": "c-1110",
+      "text": "Низкий порог отклика при низком контроле",
+      "full": "В конспекте: «высокий порог эмоционального отклика при низком контроле». Исправлено: при повышенной возбудимости порог отклика низкий.",
+      "categoryIds": [
+        "er-excit"
+      ],
+      "kind": "feature",
+      "sphere": "emotion",
+      "why": "Лёгкий отклик при низком контроле — повышенная возбудимость.",
+      "source": {
+        "file": "exam.md",
+        "line": 937
+      },
+      "verified": false
+    },
+    {
+      "id": "c-1111",
+      "text": "Нарушен контроль проявлений",
+      "categoryIds": [
+        "er-excit",
+        "er-stagnation"
+      ],
+      "kind": "feature",
+      "sphere": "emotion",
+      "why": "Лёгкий отклик при низком контроле — повышенная возбудимость.",
+      "source": {
+        "file": "exam.md",
+        "line": 937
+      },
+      "verified": false
+    },
+    {
+      "id": "c-1112",
+      "text": "Быстро и сильно возбуждается",
+      "full": "Повышенная эмоциональная возбудимость: отклик возникает легко.",
+      "categoryIds": [
+        "er-excit"
+      ],
+      "kind": "feature",
+      "sphere": "emotion",
+      "why": "Лёгкий отклик при низком контроле — повышенная возбудимость.",
+      "source": {
+        "file": "exam.md",
+        "line": 937
+      },
+      "verified": false
+    },
+    {
+      "id": "c-1113",
+      "text": "Всё время одно и то же состояние",
+      "categoryIds": [
+        "er-stagnation"
+      ],
+      "kind": "feature",
+      "sphere": "emotion",
+      "why": "Преимущественно одно и то же состояние — эмоциональный застой.",
+      "source": {
+        "file": "exam.md",
+        "line": 937
+      },
+      "verified": false
+    },
+    {
+      "id": "c-1116",
+      "text": "Настроение меняется очень часто",
+      "categoryIds": [
+        "er-labile"
+      ],
+      "kind": "feature",
+      "sphere": "emotion",
+      "why": "Настроение меняется очень часто — лабильность аффекта.",
+      "source": {
+        "file": "exam.md",
+        "line": 937
+      },
+      "verified": false
+    },
+    {
+      "id": "c-1117",
+      "text": "Частые смены эмоций",
+      "categoryIds": [
+        "er-labile"
+      ],
+      "kind": "feature",
+      "sphere": "emotion",
+      "why": "Настроение меняется очень часто — лабильность аффекта.",
+      "source": {
+        "file": "exam.md",
+        "line": 937
+      },
+      "verified": false
+    },
+    {
+      "id": "c-1118",
+      "text": "Эмоциональная лабильность",
+      "categoryIds": [
+        "er-labile"
+      ],
+      "kind": "feature",
+      "sphere": "emotion",
+      "why": "Настроение меняется очень часто — лабильность аффекта.",
+      "source": {
+        "file": "exam.md",
+        "line": 951
+      },
+      "verified": false
+    },
+    {
+      "id": "c-1119",
+      "text": "Устойчивое снижение фона настроения",
+      "categoryIds": [
+        "er-hypothymia"
+      ],
+      "kind": "feature",
+      "sphere": "emotion",
+      "why": "Устойчивое снижение фона настроения — гипотимия.",
+      "source": {
+        "file": "exam.md",
+        "line": 937
+      },
+      "verified": false
+    },
+    {
+      "id": "c-1120",
+      "text": "Сниженное настроение",
+      "categoryIds": [
+        "er-hypothymia"
+      ],
+      "kind": "feature",
+      "sphere": "emotion",
+      "why": "Устойчивое снижение фона настроения — гипотимия.",
+      "source": {
+        "file": "exam.md",
+        "line": 937
+      },
+      "verified": false
+    },
+    {
+      "id": "c-1121",
+      "text": "Грусть, подавленность",
+      "categoryIds": [
+        "er-hypothymia"
+      ],
+      "kind": "feature",
+      "sphere": "emotion",
+      "why": "Устойчивое снижение фона настроения — гипотимия.",
+      "source": {
+        "file": "exam.md",
+        "line": 937
+      },
+      "verified": false
+    },
+    {
+      "id": "c-1122",
+      "text": "Устойчивое повышение фона настроения",
+      "categoryIds": [
+        "er-hyperthymia"
+      ],
+      "kind": "feature",
+      "sphere": "emotion",
+      "why": "Устойчивое повышение фона настроения — гипертимия.",
+      "source": {
+        "file": "exam.md",
+        "line": 937
+      },
+      "verified": false
+    },
+    {
+      "id": "c-1123",
+      "text": "Приподнятое настроение",
+      "categoryIds": [
+        "er-hyperthymia"
+      ],
+      "kind": "feature",
+      "sphere": "emotion",
+      "why": "Устойчивое повышение фона настроения — гипертимия.",
+      "source": {
+        "file": "exam.md",
+        "line": 937
+      },
+      "verified": false
+    },
+    {
+      "id": "c-1124",
+      "text": "Эмоциональный подъём",
+      "categoryIds": [
+        "er-hyperthymia"
+      ],
+      "kind": "feature",
+      "sphere": "emotion",
+      "why": "Устойчивое повышение фона настроения — гипертимия.",
+      "source": {
+        "file": "exam.md",
+        "line": 937
+      },
+      "verified": false
+    },
+    {
+      "id": "c-1125",
+      "text": "Снижен порог возникновения гнева",
+      "categoryIds": [
+        "er-dysphoric"
+      ],
+      "kind": "feature",
+      "sphere": "emotion",
+      "why": "Снижен порог гнева, аффект накапливается — дисфорическое реагирование.",
+      "source": {
+        "file": "exam.md",
+        "line": 937
+      },
+      "verified": false
+    },
+    {
+      "id": "c-1126",
+      "text": "Склонность накапливать аффект",
+      "categoryIds": [
+        "er-dysphoric"
+      ],
+      "kind": "feature",
+      "sphere": "emotion",
+      "why": "Снижен порог гнева, аффект накапливается — дисфорическое реагирование.",
+      "source": {
+        "file": "exam.md",
+        "line": 937
+      },
+      "verified": false
+    },
+    {
+      "id": "c-1127",
+      "text": "Моторное отреагирование",
+      "categoryIds": [
+        "er-dysphoric"
+      ],
+      "kind": "feature",
+      "sphere": "emotion",
+      "why": "Снижен порог гнева, аффект накапливается — дисфорическое реагирование.",
+      "source": {
+        "file": "exam.md",
+        "line": 937
+      },
+      "verified": false
+    },
+    {
+      "id": "c-1128",
+      "text": "Разнонаправленные эмоции на один стимул",
+      "categoryIds": [
+        "er-ambivalence"
+      ],
+      "kind": "feature",
+      "sphere": "emotion",
+      "why": "Разнонаправленные эмоции на один стимул — амбивалентность.",
+      "source": {
+        "file": "exam.md",
+        "line": 937
+      },
+      "verified": false
+    },
+    {
+      "id": "c-1129",
+      "text": "Осознаются самим человеком",
+      "categoryIds": [
+        "er-ambivalence"
+      ],
+      "kind": "feature",
+      "sphere": "emotion",
+      "why": "Разнонаправленные эмоции на один стимул — амбивалентность.",
+      "source": {
+        "file": "exam.md",
+        "line": 937
+      },
+      "verified": false
+    },
+    {
+      "id": "c-1130",
+      "text": "Насильственные смех и плач",
+      "categoryIds": [
+        "er-ambivalence"
+      ],
+      "kind": "feature",
+      "sphere": "emotion",
+      "why": "Разнонаправленные эмоции, осознаваемые как навязанные, — амбивалентность, а не просто частая смена настроения.",
+      "source": {
+        "file": "exam.md",
+        "line": 937
+      },
+      "verified": false
+    },
+    {
+      "id": "c-1131",
+      "text": "Эмоциональные реакции",
+      "categoryIds": [
+        "strength-all"
+      ],
+      "kind": "term",
+      "sphere": "emotion",
+      "why": "Это вид эмоции по силе и длительности.",
+      "source": {
+        "file": "exam.md",
+        "line": 933
+      },
+      "verified": false
+    },
+    {
+      "id": "c-1132",
+      "text": "Настроение",
+      "categoryIds": [
+        "strength-all"
+      ],
+      "kind": "term",
+      "sphere": "emotion",
+      "why": "Это вид эмоции по силе и длительности.",
+      "source": {
+        "file": "exam.md",
+        "line": 933
+      },
+      "verified": false
+    },
+    {
+      "id": "c-1133",
+      "text": "Страсть",
+      "full": "Подчиняет себе поведение.",
+      "categoryIds": [
+        "strength-all"
+      ],
+      "kind": "term",
+      "sphere": "emotion",
+      "why": "Это вид эмоции по силе и длительности.",
+      "source": {
+        "file": "exam.md",
+        "line": 933
+      },
+      "verified": false
+    },
+    {
+      "id": "c-1134",
+      "text": "Аффект",
+      "full": "Буря, самое интенсивное, всегда кратковременное.",
+      "categoryIds": [
+        "strength-all"
+      ],
+      "kind": "term",
+      "sphere": "emotion",
+      "why": "Это вид эмоции по силе и длительности.",
+      "source": {
+        "file": "exam.md",
+        "line": 933
+      },
+      "verified": false
+    },
+    {
+      "id": "c-1135",
+      "text": "Тоска, страх, тревога",
+      "categoryIds": [
+        "syn-depr"
+      ],
+      "kind": "feature",
+      "sphere": "emotion",
+      "why": "Это эмоциональное проявление депрессивного синдрома.",
+      "source": {
+        "file": "exam.md",
+        "line": 939
+      },
+      "verified": false
+    },
+    {
+      "id": "c-1136",
+      "text": "Чувство вины, греховности",
+      "categoryIds": [
+        "syn-depr"
+      ],
+      "kind": "feature",
+      "sphere": "emotion",
+      "why": "Это эмоциональное проявление депрессивного синдрома.",
+      "source": {
+        "file": "exam.md",
+        "line": 939
+      },
+      "verified": false
+    },
+    {
+      "id": "c-1137",
+      "text": "Самоуничижение",
+      "categoryIds": [
+        "syn-depr"
+      ],
+      "kind": "feature",
+      "sphere": "emotion",
+      "why": "Это эмоциональное проявление депрессивного синдрома.",
+      "source": {
+        "file": "exam.md",
+        "line": 939
+      },
+      "verified": false
+    },
+    {
+      "id": "c-1138",
+      "text": "Ангедония",
+      "categoryIds": [
+        "syn-depr"
+      ],
+      "kind": "term",
+      "sphere": "emotion",
+      "why": "Это эмоциональное проявление депрессивного синдрома.",
+      "source": {
+        "file": "exam.md",
+        "line": 939
+      },
+      "verified": false
+    },
+    {
+      "id": "c-1139",
+      "text": "Интерес, эйфория, экстаз",
+      "categoryIds": [
+        "syn-mania"
+      ],
+      "kind": "feature",
+      "sphere": "emotion",
+      "why": "Это эмоциональное проявление маниакального синдрома.",
+      "source": {
+        "file": "exam.md",
+        "line": 941
+      },
+      "verified": false
+    },
+    {
+      "id": "c-1140",
+      "text": "Мегаломанические переживания",
+      "categoryIds": [
+        "syn-mania"
+      ],
+      "kind": "feature",
+      "sphere": "emotion",
+      "why": "Это эмоциональное проявление маниакального синдрома.",
+      "source": {
+        "file": "exam.md",
+        "line": 941
+      },
+      "verified": false
+    },
+    {
+      "id": "c-1141",
+      "text": "Гедония",
+      "categoryIds": [
+        "syn-mania"
+      ],
+      "kind": "term",
+      "sphere": "emotion",
+      "why": "Это эмоциональное проявление маниакального синдрома.",
+      "source": {
+        "file": "exam.md",
+        "line": 941
+      },
+      "verified": false
+    },
+    {
+      "id": "c-1142",
+      "text": "Высокая амплитуда реакций",
+      "categoryIds": [
+        "syn-mania"
+      ],
+      "kind": "feature",
+      "sphere": "emotion",
+      "why": "Это эмоциональное проявление маниакального синдрома.",
+      "source": {
+        "file": "exam.md",
+        "line": 941
+      },
+      "verified": false
+    },
+    {
+      "id": "c-1143",
+      "text": "Двигательное и идеаторное возбуждение",
+      "categoryIds": [
+        "syn-mania"
+      ],
+      "kind": "feature",
+      "sphere": "emotion",
+      "why": "Это эмоциональное проявление маниакального синдрома.",
+      "source": {
+        "file": "exam.md",
+        "line": 941
+      },
+      "verified": false
+    },
+    {
+      "id": "c-1144",
+      "text": "Стойкое снижение амплитуды реакций",
+      "categoryIds": [
+        "syn-fade"
+      ],
+      "kind": "feature",
+      "sphere": "emotion",
+      "why": "Стойкое снижение амплитуды реакций, апатия — эмоциональное угасание.",
+      "source": {
+        "file": "exam.md",
+        "line": 943
+      },
+      "verified": false
+    },
+    {
+      "id": "c-1145",
+      "text": "Сужен спектр и порог реакций",
+      "categoryIds": [
+        "syn-fade"
+      ],
+      "kind": "feature",
+      "sphere": "emotion",
+      "why": "Стойкое снижение амплитуды реакций, апатия — эмоциональное угасание.",
+      "source": {
+        "file": "exam.md",
+        "line": 943
+      },
+      "verified": false
+    },
+    {
+      "id": "c-1146",
+      "text": "Апатия",
+      "categoryIds": [
+        "syn-fade"
+      ],
+      "kind": "term",
+      "sphere": "emotion",
+      "why": "Стойкое снижение амплитуды реакций, апатия — эмоциональное угасание.",
+      "source": {
+        "file": "exam.md",
+        "line": 943
+      },
+      "verified": false
+    },
+    {
+      "id": "c-1147",
+      "text": "Обеднение эмоций",
+      "categoryIds": [
+        "ed-schizo"
+      ],
+      "kind": "feature",
+      "sphere": "emotion",
+      "why": "Это особенность эмоций при шизофрении.",
+      "source": {
+        "file": "exam.md",
+        "line": 945
+      },
+      "verified": false
+    },
+    {
+      "id": "c-1148",
+      "text": "Парадоксальные ответы на стимулы",
+      "categoryIds": [
+        "ed-schizo"
+      ],
+      "kind": "feature",
+      "sphere": "emotion",
+      "why": "Это особенность эмоций при шизофрении.",
+      "source": {
+        "file": "exam.md",
+        "line": 945
+      },
+      "verified": false
+    },
+    {
+      "id": "c-1149",
+      "text": "Нарушены компоненты переживаний",
+      "full": "Нарушения субъективного и экспрессивного компонентов эмоциональных переживаний.",
+      "categoryIds": [
+        "ed-schizo"
+      ],
+      "kind": "feature",
+      "sphere": "emotion",
+      "why": "Это особенность эмоций при шизофрении.",
+      "source": {
+        "file": "exam.md",
+        "line": 945
+      },
+      "verified": false
+    },
+    {
+      "id": "c-1150",
+      "text": "Классические депрессия и мания",
+      "categoryIds": [
+        "ed-affective"
+      ],
+      "kind": "feature",
+      "sphere": "emotion",
+      "why": "Классические депрессии и мании, изменение порога — аффективные психозы.",
+      "source": {
+        "file": "exam.md",
+        "line": 947
+      },
+      "verified": false
+    },
+    {
+      "id": "c-1151",
+      "text": "Порог реагирования повышен или понижен",
+      "categoryIds": [
+        "ed-affective"
+      ],
+      "kind": "feature",
+      "sphere": "emotion",
+      "why": "Классические депрессии и мании, изменение порога — аффективные психозы.",
+      "source": {
+        "file": "exam.md",
+        "line": 947
+      },
+      "verified": false
+    },
+    {
+      "id": "c-1152",
+      "text": "Меняются мотивация и отношение к миру",
+      "categoryIds": [
+        "ed-affective"
+      ],
+      "kind": "feature",
+      "sphere": "emotion",
+      "why": "Классические депрессии и мании, изменение порога — аффективные психозы.",
+      "source": {
+        "file": "exam.md",
+        "line": 947
+      },
+      "verified": false
+    },
+    {
+      "id": "c-1154",
+      "text": "Высокая амплитуда",
+      "categoryIds": [
+        "ed-organic"
+      ],
+      "kind": "feature",
+      "sphere": "emotion",
+      "why": "Это особенность эмоций при органических заболеваниях мозга.",
+      "source": {
+        "file": "exam.md",
+        "line": 949
+      },
+      "verified": false
+    },
+    {
+      "id": "c-1155",
+      "text": "Застойность аффекта",
+      "categoryIds": [
+        "ed-organic",
+        "er-stagnation"
+      ],
+      "kind": "feature",
+      "sphere": "emotion",
+      "why": "Это особенность эмоций при органических заболеваниях мозга.",
+      "source": {
+        "file": "exam.md",
+        "line": 949
+      },
+      "verified": false
+    },
+    {
+      "id": "c-1156",
+      "text": "Склонность к дисфорической развязке",
+      "categoryIds": [
+        "ed-organic"
+      ],
+      "kind": "feature",
+      "sphere": "emotion",
+      "why": "Это особенность эмоций при органических заболеваниях мозга.",
+      "source": {
+        "file": "exam.md",
+        "line": 949
+      },
+      "verified": false
+    },
+    {
+      "id": "c-1157",
+      "text": "Мотивация: побуждение к действию",
+      "full": "Мотивация — побуждение к направленному действию.",
+      "categoryIds": [
+        "mot-def"
+      ],
+      "kind": "term",
+      "why": "Это определение из раздела о мотивации.",
+      "source": {
+        "file": "exam.md",
+        "line": 961
+      },
+      "verified": false
+    },
+    {
+      "id": "c-1158",
+      "text": "Потребность: состояние нужды",
+      "full": "Потребность — создаваемое испытываемой нуждой состояние.",
+      "categoryIds": [
+        "mot-def"
+      ],
+      "kind": "term",
+      "why": "Это определение из раздела о мотивации.",
+      "source": {
+        "file": "exam.md",
+        "line": 961
+      },
+      "verified": false
+    },
+    {
+      "id": "c-1159",
+      "text": "Мотив: осознанное побуждение к цели",
+      "full": "Мотив — довод в пользу выбираемого действия, осознание его личностного смысла, осознанное побуждение к цели.",
+      "categoryIds": [
+        "mot-def"
+      ],
+      "kind": "term",
+      "why": "Это определение из раздела о мотивации.",
+      "source": {
+        "file": "exam.md",
+        "line": 961
+      },
+      "verified": false
+    },
+    {
+      "id": "c-1160",
+      "text": "Воля: сознательная регуляция активности",
+      "full": "Воля — психический процесс сознательной регуляции психической активности, направленный на результат.",
+      "categoryIds": [
+        "mot-def"
+      ],
+      "kind": "term",
+      "why": "Это определение из раздела о мотивации.",
+      "source": {
+        "file": "exam.md",
+        "line": 961
+      },
+      "verified": false
+    },
+    {
+      "id": "c-1161",
+      "text": "Индивидуальная иерархия потребностей",
+      "categoryIds": [
+        "mot-pheno"
+      ],
+      "kind": "term",
+      "why": "Это один из феноменов мотивационной и волевой активности.",
+      "source": {
+        "file": "exam.md",
+        "line": 963
+      },
+      "verified": false
+    },
+    {
+      "id": "c-1162",
+      "text": "Спонтанный компонент",
+      "full": "Интерес, выбор цели по собственной инициативе, стремление к результату.",
+      "categoryIds": [
+        "mot-pheno"
+      ],
+      "kind": "term",
+      "why": "Это один из феноменов мотивационной и волевой активности.",
+      "source": {
+        "file": "exam.md",
+        "line": 963
+      },
+      "verified": false
+    },
+    {
+      "id": "c-1163",
+      "text": "Динамический компонент",
+      "full": "Скорость, подвижность, гибкость, частота процессов целеполагания и целедостижения.",
+      "categoryIds": [
+        "mot-pheno"
+      ],
+      "kind": "term",
+      "why": "Это один из феноменов мотивационной и волевой активности.",
+      "source": {
+        "file": "exam.md",
+        "line": 963
+      },
+      "verified": false
+    },
+    {
+      "id": "c-1164",
+      "text": "Устойчивость и интенсивность воли",
+      "full": "Характеристики волевого процесса, обеспечивающие продуктивность и преодоление трудностей.",
+      "categoryIds": [
+        "mot-pheno"
+      ],
+      "kind": "term",
+      "why": "Это один из феноменов мотивационной и волевой активности.",
+      "source": {
+        "file": "exam.md",
+        "line": 963
+      },
+      "verified": false
+    },
+    {
+      "id": "c-1165",
+      "text": "Доминирующие потребности",
+      "categoryIds": [
+        "needs-types"
+      ],
+      "kind": "term",
+      "why": "Это вид потребностей в индивидуальной иерархии.",
+      "source": {
+        "file": "exam.md",
+        "line": 963
+      },
+      "verified": false
+    },
+    {
+      "id": "c-1166",
+      "text": "Автономизированные потребности",
+      "categoryIds": [
+        "needs-types"
+      ],
+      "kind": "term",
+      "why": "Это вид потребностей в индивидуальной иерархии.",
+      "source": {
+        "file": "exam.md",
+        "line": 963
+      },
+      "verified": false
+    },
+    {
+      "id": "c-1167",
+      "text": "Исключённые потребности",
+      "categoryIds": [
+        "needs-types"
+      ],
+      "kind": "term",
+      "why": "Это вид потребностей в индивидуальной иерархии.",
+      "source": {
+        "file": "exam.md",
+        "line": 963
+      },
+      "verified": false
+    },
+    {
+      "id": "c-1168",
+      "text": "Нарушение спонтанности",
+      "categoryIds": [
+        "md-schizo"
+      ],
+      "kind": "feature",
+      "why": "Это нарушение мотивации при шизофрении.",
+      "source": {
+        "file": "exam.md",
+        "line": 965
+      },
+      "verified": false
+    },
+    {
+      "id": "c-1169",
+      "text": "Искажения потребностной сферы",
+      "categoryIds": [
+        "md-schizo"
+      ],
+      "kind": "feature",
+      "why": "Это нарушение мотивации при шизофрении.",
+      "source": {
+        "file": "exam.md",
+        "line": 965
+      },
+      "verified": false
+    },
+    {
+      "id": "c-1170",
+      "text": "Парадоксальное отношение мотив-цель",
+      "categoryIds": [
+        "md-schizo"
+      ],
+      "kind": "feature",
+      "why": "Это нарушение мотивации при шизофрении.",
+      "source": {
+        "file": "exam.md",
+        "line": 965
+      },
+      "verified": false
+    },
+    {
+      "id": "c-1172",
+      "text": "Снижение волевого компонента",
+      "categoryIds": [
+        "md-schizo"
+      ],
+      "kind": "feature",
+      "why": "Это нарушение мотивации при шизофрении.",
+      "source": {
+        "file": "exam.md",
+        "line": 965
+      },
+      "verified": false
+    },
+    {
+      "id": "c-1173",
+      "text": "Частота целеполагания растёт или падает",
+      "categoryIds": [
+        "md-affective"
+      ],
+      "kind": "feature",
+      "why": "Это нарушение мотивации при аффективных психозах.",
+      "source": {
+        "file": "exam.md",
+        "line": 965
+      },
+      "verified": false
+    },
+    {
+      "id": "c-1174",
+      "text": "Расторможены низшие потребности",
+      "categoryIds": [
+        "md-affective"
+      ],
+      "kind": "feature",
+      "why": "Это нарушение мотивации при аффективных психозах.",
+      "source": {
+        "file": "exam.md",
+        "line": 965
+      },
+      "verified": false
+    },
+    {
+      "id": "c-1175",
+      "text": "Быстрая смена потребностей (мания)",
+      "categoryIds": [
+        "md-affective"
+      ],
+      "kind": "feature",
+      "why": "Это нарушение мотивации при аффективных психозах.",
+      "source": {
+        "file": "exam.md",
+        "line": 965
+      },
+      "verified": false
+    },
+    {
+      "id": "c-1176",
+      "text": "Снижена гибкость целеполагания",
+      "full": "Снижение скорости, подвижности, гибкости процессов целеполагания.",
+      "categoryIds": [
+        "md-organic"
+      ],
+      "kind": "feature",
+      "why": "Это нарушение мотивации при органических поражениях мозга.",
+      "source": {
+        "file": "exam.md",
+        "line": 965
+      },
+      "verified": false
+    },
+    {
+      "id": "c-1177",
+      "text": "Потребности обеднены, однообразны",
+      "categoryIds": [
+        "md-organic"
+      ],
+      "kind": "feature",
+      "why": "Это нарушение мотивации при органических поражениях мозга.",
+      "source": {
+        "file": "exam.md",
+        "line": 965
+      },
+      "verified": false
+    },
+    {
+      "id": "c-1178",
+      "text": "Застревание потребностей",
+      "categoryIds": [
+        "md-organic"
+      ],
+      "kind": "feature",
+      "why": "Это нарушение мотивации при органических поражениях мозга.",
+      "source": {
+        "file": "exam.md",
+        "line": 965
+      },
+      "verified": false,
+      "full": "В конспекте: «затревание» потребностей (вероятно, застревание)."
+    },
+    {
+      "id": "c-1179",
+      "text": "Личные потребности на первом месте",
+      "categoryIds": [
+        "md-epilepsy"
+      ],
+      "kind": "feature",
+      "why": "Снижение иерархии: личные потребности на первом месте.",
+      "source": {
+        "file": "exam.md",
+        "line": 965
+      },
+      "verified": false
+    },
+    {
+      "id": "c-1180",
+      "text": "Снижена иерархия потребностей",
+      "categoryIds": [
+        "md-epilepsy"
+      ],
+      "kind": "feature",
+      "why": "Снижение иерархии: личные потребности на первом месте.",
+      "source": {
+        "file": "exam.md",
+        "line": 965
+      },
+      "verified": false
+    },
+    {
+      "id": "c-1181",
+      "text": "Личное важнее общего",
+      "full": "Иерархия потребностей снижается: на первом месте личные потребности.",
+      "categoryIds": [
+        "md-epilepsy"
+      ],
+      "kind": "feature",
+      "why": "Снижение иерархии: личные потребности на первом месте.",
+      "source": {
+        "file": "exam.md",
+        "line": 965
+      },
+      "verified": false
+    },
+    {
+      "id": "c-1182",
+      "text": "Фиксация на затруднённых потребностях",
+      "categoryIds": [
+        "md-neurosis"
+      ],
+      "kind": "feature",
+      "why": "Фиксация на потребностях, затруднённых из-за болезни — неврозы.",
+      "source": {
+        "file": "exam.md",
+        "line": 965
+      },
+      "verified": false
+    },
+    {
+      "id": "c-1183",
+      "text": "Фиксация на затруднённых мотивах",
+      "categoryIds": [
+        "md-neurosis"
+      ],
+      "kind": "feature",
+      "why": "Фиксация на потребностях, затруднённых из-за болезни — неврозы.",
+      "source": {
+        "file": "exam.md",
+        "line": 965
+      },
+      "verified": false
+    },
+    {
+      "id": "c-1184",
+      "text": "Затруднены болезнью",
+      "categoryIds": [
+        "md-neurosis"
+      ],
+      "kind": "feature",
+      "why": "Фиксация на потребностях, затруднённых из-за болезни — неврозы.",
+      "source": {
+        "file": "exam.md",
+        "line": 965
+      },
+      "verified": false
+    },
+    {
+      "id": "c-1185",
+      "text": "Тотальность",
+      "categoryIds": [
+        "pe-triad"
+      ],
+      "kind": "term",
+      "why": "Признак расстройства личности по Ганнушкину.",
+      "source": {
+        "file": "exam.md",
+        "line": 957
+      },
+      "verified": false
+    },
+    {
+      "id": "c-1186",
+      "text": "Стабильность",
+      "categoryIds": [
+        "pe-triad"
+      ],
+      "kind": "term",
+      "why": "Признак расстройства личности по Ганнушкину.",
+      "source": {
+        "file": "exam.md",
+        "line": 957
+      },
+      "verified": false
+    },
+    {
+      "id": "c-1187",
+      "text": "Социальная дезадаптация",
+      "categoryIds": [
+        "pe-triad"
+      ],
+      "kind": "term",
+      "why": "Признак расстройства личности по Ганнушкину.",
+      "source": {
+        "file": "exam.md",
+        "line": 957
+      },
+      "verified": false
+    },
+    {
+      "id": "c-1188",
+      "text": "Изменение мотивов и смыслообразования",
+      "full": "Изменение мотивов, их иерархии, смыслообразования.",
+      "categoryIds": [
+        "pers-chg"
+      ],
+      "kind": "term",
+      "why": "Это одно из нарушений личности.",
+      "source": {
+        "file": "exam.md",
+        "line": 955
+      },
+      "verified": false
+    },
+    {
+      "id": "c-1189",
+      "text": "Нарушение самооценки",
+      "full": "Нарушения самооценки и уровня притязаний.",
+      "categoryIds": [
+        "pers-chg"
+      ],
+      "kind": "term",
+      "why": "Это одно из нарушений личности.",
+      "source": {
+        "file": "exam.md",
+        "line": 955
+      },
+      "verified": false
+    },
+    {
+      "id": "c-1190",
+      "text": "Нарушение общения и саморегуляции",
+      "full": "Нарушения общения, самоконтроля и саморегуляции.",
+      "categoryIds": [
+        "pers-chg"
+      ],
+      "kind": "term",
+      "why": "Это одно из нарушений личности.",
+      "source": {
+        "file": "exam.md",
+        "line": 955
+      },
+      "verified": false
     }
   ],
   "cases": [
@@ -14632,7 +17048,7 @@
         "c-04008",
         "c-04001"
       ],
-      "explanation": "Формальное участие, отвергание помощи и жалобы на утомление без утомления: шизофренический ППС. Латентные признаки закрепляют диагноз. С психотическим ППС отличается тем, что есть мотив обследования и обследование возможно.",
+      "explanation": "Формальное участие, отвергание помощи и жалобы на утомление без утомления: шизофренический ППС. Латентные признаки закрепляют диагноз. От психотического ППС отличается тем, что есть мотив обследования и обследование возможно.",
       "verified": false
     },
     {
@@ -14668,7 +17084,7 @@
         "c-04022",
         "c-04023",
         "c-04024",
-        "c-04026"
+        "c-04153"
       ],
       "explanation": "Подавленный вид, торможение, обесценивание смысла и гиперкритичность указывают на депрессивный ППС.",
       "verified": false
@@ -14742,7 +17158,7 @@
       "clueCardIds": [
         "c-04112",
         "c-04113",
-        "c-04115",
+        "c-04114",
         "c-04116",
         "c-04117"
       ],
@@ -14784,7 +17200,7 @@
         "c-04159",
         "c-04165"
       ],
-      "explanation": "Обследование невозможно, мышление не отражает реальность, нарушены все сферы: психотический ППС.",
+      "explanation": "Обследование невозможно, нарушены все сферы, есть восприятие без объекта: психотический ППС. Сохранный категориальный строй был бы у мании.",
       "verified": false
     },
     {
@@ -14803,7 +17219,7 @@
         "c-04075",
         "c-04077"
       ],
-      "explanation": "Неопрятность, улучшение при стимуляции, адекватное использование помощи и доминирование памяти: органический ППС.",
+      "explanation": "Неопрятность, улучшение при стимуляции, адекватное использование помощи и доминирование нарушений памяти: органический ППС.",
       "verified": false
     }
   ]
