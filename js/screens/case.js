@@ -99,7 +99,7 @@ export function caseScreen(ctx, forceId) {
       if (cs.intro) body.push(h('div', { class: 'note' }, cs.intro));
       body.push(...clueNodes());
       body.push(h('div', { class: 'row', style: 'margin-top:8px' },
-        shown < total ? h('button', { class: 'btn grow', onclick: () => { shown++; scrollTo = '.clue:last-of-type'; render(); } }, 'Ещё улика') : null,
+        shown < total ? h('button', { class: 'btn grow', onclick: () => { shown++; scrollTo = '.clue'; render(); } }, 'Ещё улика') : null,
         h('button', { class: 'btn primary grow', onclick: next }, 'Отвечаю')));
     } else if (s === 'syndrome') {
       body.push(h('p', { class: 'muted' }, 'Какой ППС? Ответь про себя, потом выбери.'));
@@ -111,7 +111,6 @@ export function caseScreen(ctx, forceId) {
           if (id === cs.answerCategoryId) { st.synDone = true; st.synFeedback = { good: true, text: 'Верно.' }; }
           else {
             st.synWrong.push(id);
-            const w = cs.wrongOptions.find((x) => x.categoryId === id);
             st.synFeedback = { good: false, text: 'Не подходит. Посмотри на улики ещё раз; разбор будет в протоколе.' };
           }
           scrollTo = '.info';
@@ -119,7 +118,7 @@ export function caseScreen(ctx, forceId) {
         }
       }, title(id)))));
       if (st.synFeedback) body.push(h('div', { class: 'info ' + (st.synFeedback.good ? 'good' : 'bad'), role: 'status' }, st.synFeedback.text));
-      if (!st.synDone && shown < total) body.push(h('button', { class: 'btn block small', onclick: () => { shown++; scrollTo = '.clue:last-of-type'; render(); } }, 'Ещё улика (меньше звёзд)'));
+      if (!st.synDone && shown < total) body.push(h('button', { class: 'btn block small', onclick: () => { shown++; scrollTo = '.clue'; render(); } }, 'Ещё улика (меньше звёзд)'));
       if (st.synDone) body.push(h('button', { class: 'btn primary block', onclick: next }, 'Дальше'));
     } else if (s === 'variant') {
       body.push(h('p', { class: 'muted' }, 'Какой это вариант?'));
@@ -131,7 +130,7 @@ export function caseScreen(ctx, forceId) {
       if (st.varWrong.length && !st.varDone) body.push(h('div', { class: 'info bad', role: 'status' }, 'Не этот вариант. Посмотри на улики ещё раз.'));
       if (st.varDone) body.push(h('div', { class: 'info good', role: 'status' }, 'Верно: ' + cs.variant + ' вариант.'), h('button', { class: 'btn primary block', onclick: next }, 'Дальше'));
     } else if (s === 'justify') {
-      body.push(h('p', { class: 'muted' }, 'Отметь решающие улики (1–' + Math.max(1, cs.keyClueIds.length) + '), на которых держится ответ.'));
+      body.push(h('p', { class: 'muted' }, 'Отметь решающие улики (1–3), на которых держится ответ.'));
       body.push(...clueNodes({ all: true, pick: true }));
       if (!st.checked) body.push(h('button', { class: 'btn primary block', disabled: !st.sel.size, onclick: () => { st.checked = true; scrollTo = '.info'; render(); } }, 'Проверить'));
       else {
@@ -159,10 +158,10 @@ export function caseScreen(ctx, forceId) {
         h('button', { class: 'btn', onclick: () => { if (stepIdx === 0 || confirm('Выйти? Ход случая не сохранится.')) ctx.go.home(); }, 'aria-label': 'Домой' }, '‹'),
         h('div', { class: 'title' }, 'Клинический случай'),
         h('div', { class: 'pill' }, h('small', {}, 'Шаг'), stepIdx < 2 ? String(stepIdx + 1) : (stepIdx + 1) + '/' + steps.length)),
-      h('div', { class: 'progressbar' }, h('i', { style: 'width:' + Math.round(100 * (stepIdx + 1) / steps.length) + '%' })),
+      h('div', { class: 'progressbar' }, h('i', { style: 'width:' + (stepIdx < 2 ? Math.round(100 * (stepIdx + 1) / 4) : Math.round(100 * (stepIdx + 1) / steps.length)) + '%' })),
       body), s === lastStep);
     lastStep = s;
-    if (scrollTo) { document.querySelector(scrollTo)?.scrollIntoView({ block: 'nearest' }); scrollTo = null; }
+    if (scrollTo) { const els = document.querySelectorAll(scrollTo); (els[els.length - 1])?.scrollIntoView({ block: 'nearest' }); scrollTo = null; }
   }
 
   function justifyScore() {
